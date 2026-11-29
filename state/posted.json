@@ -1669,5 +1669,63 @@
   "buffer_post_id": "6b0a73cdfe7140cdac956d1d",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-11-28-hikvision-colorvu-ds-2ce72df3t-lfs"
+ },
+ {
+  "date": "2026-11-29",
+  "product_id": 6216,
+  "product": "iDS-7204HQHI-M1/T Hikvision AcuSense DVR snimač 4 kanala 1080p",
+  "category": "Snimači",
+  "url": "https://super-vision.rs/proizvod/ids-7204hqhi-m1-t-hikvision-acusense-dvr-snimac-4-kanala-1080p/",
+  "keyword": "snimač za video nadzor",
+  "format": "f2",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Imaš analogne kamere? / Snimač za video nadzor bez nove instalacije.",
+  "music_style": "chill",
+  "music_track": "chill/alex-morgan-lofi-chill-vlog-beats-573883.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b0bbbff5d4376bde30904d1",
+   "tiktok": "6b0bbbff64285fb3376768c4",
+   "linkedin": "6b0bbc005e276ead9f02d7df"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-11-29 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-11-29-hikvision-dvr-snimac-4-kanala-ids-7204hqhi-m1-t.mp4",
+  "buffer_post_id": "6b0bbbff5d4376bde30904d1",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-11-29-hikvision-dvr-snimac-4-kanala-ids-7204hqhi-m1-t"
+ },
+ {
+  "date": "2026-11-29",
+  "product_id": 6238,
+  "product": "DS-2CD1T27G3-LIU Hikvision IP bullet kamera 2MP ColorVu 2.8mm",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/ds-2cd1t27g3-liu-hikvision-ip-bullet-kamera-2mp-colorvu-2-8mm/",
+  "keyword": "kamera u boji noću",
+  "format": "f5",
+  "hook_type": "provokativno",
+  "hook_text": "Noću ti ne treba crno-bela slika. / Kamera u boji noću za dvorište i radnju.",
+  "music_style": "chill",
+  "music_track": "chill/velariomusic-chill-lofi-616929.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b0bbc015d4376bde3090546",
+   "tiktok": "6b0bbc025e276ead9f02d85f",
+   "linkedin": "6b0bbc036deb6443510b122b"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-11-29 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-11-29-hikvision-kamera-u-boji-nocu-ds-2cd1t27g3-liu.mp4",
+  "buffer_post_id": "6b0bbc015d4376bde3090546",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-11-29-hikvision-kamera-u-boji-nocu-ds-2cd1t27g3-liu"
  }
 ]

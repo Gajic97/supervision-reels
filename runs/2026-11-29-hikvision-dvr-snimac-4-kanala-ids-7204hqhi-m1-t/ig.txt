@@ -1,0 +1,18 @@
+Snimač za video nadzor koji ne traži novu instalaciju: Hikvision iDS-7204HQHI-M1/T, AcuSense DVR za 4 kamere.
+
+Imaš analogne kamere na koaksijalnom kablu? Ovaj snimač prima HDTVI, AHD, CVI i CVBS kamere, pa postojeća instalacija ostaje.
+
+- 4 kanala, rezolucija 1080p
+- Motion Detection 2.0 razlikuje ljude i vozila
+- perimetarska zaštita na do 2 kanala
+- radi i sa IP kamerama, do 6 IP kamera do 6 MP
+- dvosmerni audio preko koaksijalnog kabla (ako i kamera podržava zvuk)
+- snimak gledaš sa telefona preko Hik-Connect
+
+Za stanove, kuće, lokale i kancelarije sa do četiri kamere.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju, isporuka za 2 radna dana. Link u bio.
+
+Imaš analogne ili IP kamere? Napiši u komentar.
+
+#snimačzavideonadzor #videonadzor #hikvision #acusense #supervision
