@@ -1,5 +1,5 @@
 {
- "generated": "29.11.2026. 09:44",
+ "generated": "30.11.2026. 06:46",
  "reels": [
   {
    "date": "2026-11-29",
@@ -11,9 +11,31 @@
    "music_style": "chill",
    "video": "https://gajic97.github.io/supervision-reels/v/2026-11-29-hikvision-kamera-u-boji-nocu-ds-2cd1t27g3-liu.mp4",
    "scheduled": "2026-11-29 19:30",
-   "channels": {},
-   "views": 0,
-   "eng": 0
+   "channels": {
+    "instagram": {
+     "views": 72.0,
+     "reach": 46.0,
+     "eng": 0.0,
+     "watch": 3.75,
+     "link": "https://www.instagram.com/reel/DgVenMCSpHs/"
+    },
+    "tiktok": {
+     "views": 0.0,
+     "reach": 0.0,
+     "eng": 0.0,
+     "watch": 0.0,
+     "link": "https://tiktok.com/@supervision.doo/video/7713662698612854036"
+    },
+    "linkedin": {
+     "views": 0.0,
+     "reach": 0.0,
+     "eng": 0.0,
+     "watch": 0.0,
+     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532873786858336257"
+    }
+   },
+   "views": 72.0,
+   "eng": 0.0
   },
   {
    "date": "2026-11-29",
@@ -25,9 +47,31 @@
    "music_style": "chill",
    "video": "https://gajic97.github.io/supervision-reels/v/2026-11-29-hikvision-dvr-snimac-4-kanala-ids-7204hqhi-m1-t.mp4",
    "scheduled": "2026-11-29 12:30",
-   "channels": {},
-   "views": 0,
-   "eng": 0
+   "channels": {
+    "instagram": {
+     "views": 144.0,
+     "reach": 104.0,
+     "eng": 0.0,
+     "watch": 2.36,
+     "link": "https://www.instagram.com/reel/DgUuiX_q3W4/"
+    },
+    "tiktok": {
+     "views": 0.0,
+     "reach": 0.0,
+     "eng": 0.0,
+     "watch": 0.0,
+     "link": "https://tiktok.com/@supervision.doo/video/7713554336663522561"
+    },
+    "linkedin": {
+     "views": 0.0,
+     "reach": 0.0,
+     "eng": 0.0,
+     "watch": 0.0,
+     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532767932385382400"
+    }
+   },
+   "views": 144.0,
+   "eng": 0.0
   },
   {
    "date": "2026-11-28",
@@ -41,17 +85,17 @@
    "scheduled": "2026-11-28 19:30",
    "channels": {
     "instagram": {
-     "views": 49.0,
-     "reach": 31.0,
+     "views": 64.0,
+     "reach": 45.0,
      "eng": 0.0,
-     "watch": 1.86,
+     "watch": 1.94,
      "link": "https://www.instagram.com/reel/DgS578zhoHc/"
     },
     "tiktok": {
-     "views": 0.0,
+     "views": 86.0,
      "reach": 0.0,
-     "eng": 0.0,
-     "watch": 0.0,
+     "eng": 2.0,
+     "watch": 2.47,
      "link": "https://tiktok.com/@supervision.doo/video/7713291615397219591"
     },
     "linkedin": {
@@ -62,8 +106,8 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532511426847109120"
     }
    },
-   "views": 49.0,
-   "eng": 0.0
+   "views": 150.0,
+   "eng": 2.0
   },
   {
    "date": "2026-11-28",
@@ -77,17 +121,17 @@
    "scheduled": "2026-11-28 12:30",
    "channels": {
     "instagram": {
-     "views": 74.0,
-     "reach": 43.0,
+     "views": 91.0,
+     "reach": 57.0,
      "eng": 0.0,
-     "watch": 2.1,
+     "watch": 1.96,
      "link": "https://www.instagram.com/reel/DgSJq6xzF1A/"
     },
     "tiktok": {
-     "views": 8.0,
+     "views": 111.0,
      "reach": 0.0,
      "eng": 0.0,
-     "watch": 4.24,
+     "watch": 3.03,
      "link": "https://tiktok.com/@supervision.doo/video/7713183260221689095"
     },
     "linkedin": {
@@ -98,7 +142,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532405543962083328"
     }
    },
-   "views": 82.0,
+   "views": 202.0,
    "eng": 0.0
   },
   {
@@ -113,17 +157,17 @@
    "scheduled": "2026-11-27 19:30",
    "channels": {
     "instagram": {
-     "views": 160.0,
+     "views": 163.0,
      "reach": 118.0,
      "eng": 0.0,
-     "watch": 3.1,
+     "watch": 3.07,
      "link": "https://www.instagram.com/reel/DgQVDX1vTIP/"
     },
     "tiktok": {
-     "views": 144.0,
+     "views": 147.0,
      "reach": 0.0,
      "eng": 2.0,
-     "watch": 2.47,
+     "watch": 2.44,
      "link": "https://tiktok.com/@supervision.doo/video/7712920336827763969"
     },
     "linkedin": {
@@ -134,7 +178,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532149057910161408"
     }
    },
-   "views": 304.0,
+   "views": 310.0,
    "eng": 2.0
   },
   {
@@ -149,17 +193,17 @@
    "scheduled": "2026-11-27 12:30",
    "channels": {
     "instagram": {
-     "views": 95.0,
-     "reach": 55.0,
+     "views": 99.0,
+     "reach": 58.0,
      "eng": 0.0,
-     "watch": 2.76,
+     "watch": 2.78,
      "link": "https://www.instagram.com/reel/DgPk7lwhx8A/"
     },
     "tiktok": {
-     "views": 120.0,
-     "reach": 0.0,
-     "eng": 2.0,
-     "watch": 2.71,
+     "views": 323.0,
+     "reach": 103.0,
+     "eng": 3.0,
+     "watch": 2.77,
      "link": "https://tiktok.com/@supervision.doo/video/7712812204063706386"
     },
     "linkedin": {
@@ -170,8 +214,8 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532043215672377346"
     }
    },
-   "views": 215.0,
-   "eng": 2.0
+   "views": 422.0,
+   "eng": 3.0
   },
   {
    "date": "2026-11-26",
@@ -193,9 +237,9 @@
     },
     "tiktok": {
      "views": 157.0,
-     "reach": 55.0,
+     "reach": 157.0,
      "eng": 3.0,
-     "watch": 2.81,
+     "watch": 2.82,
      "link": "https://www.tiktok.com/@supervision.doo/video/7712549400488267016?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -293,17 +337,17 @@
    "scheduled": "2026-11-25 12:30",
    "channels": {
     "instagram": {
-     "views": 151.0,
-     "reach": 116.0,
+     "views": 152.0,
+     "reach": 117.0,
      "eng": 1.0,
-     "watch": 2.33,
+     "watch": 2.32,
      "link": "https://www.instagram.com/reel/DgKbT6UtEEC/"
     },
     "tiktok": {
      "views": 121.0,
      "reach": 121.0,
      "eng": 0.0,
-     "watch": 2.61,
+     "watch": 2.62,
      "link": "https://www.tiktok.com/@supervision.doo/video/7712069966819855622?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -314,7 +358,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531318401374552064"
     }
    },
-   "views": 273.0,
+   "views": 274.0,
    "eng": 1.0
   },
   {
@@ -365,10 +409,10 @@
    "scheduled": "2026-11-24 12:30",
    "channels": {
     "instagram": {
-     "views": 84.0,
-     "reach": 67.0,
+     "views": 86.0,
+     "reach": 68.0,
      "eng": 0.0,
-     "watch": 2.87,
+     "watch": 2.83,
      "link": "https://www.instagram.com/reel/DgH2jqsjVZ_/"
     },
     "tiktok": {
@@ -386,7 +430,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530956142949302272"
     }
    },
-   "views": 202.0,
+   "views": 204.0,
    "eng": 0.0
   },
   {
@@ -411,7 +455,7 @@
      "views": 505.0,
      "reach": 498.0,
      "eng": 4.0,
-     "watch": 3.9,
+     "watch": 3.89,
      "link": "https://www.tiktok.com/@supervision.doo/video/7711436255711497479?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -437,10 +481,10 @@
    "scheduled": "2026-11-23 12:30",
    "channels": {
     "instagram": {
-     "views": 109.0,
-     "reach": 87.0,
+     "views": 110.0,
+     "reach": 88.0,
      "eng": 0.0,
-     "watch": 3.69,
+     "watch": 3.68,
      "link": "https://www.instagram.com/reel/DgFRwI4kRee/"
     },
     "tiktok": {
@@ -458,7 +502,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530593668035108864"
     }
    },
-   "views": 257.0,
+   "views": 258.0,
    "eng": 0.0
   },
   {
@@ -473,17 +517,17 @@
    "scheduled": "2026-11-22 19:30",
    "channels": {
     "instagram": {
-     "views": 88.0,
-     "reach": 65.0,
+     "views": 89.0,
+     "reach": 66.0,
      "eng": 0.0,
-     "watch": 1.88,
+     "watch": 1.87,
      "link": "https://www.instagram.com/reel/DgDdAsElMPW/"
     },
     "tiktok": {
      "views": 173.0,
      "reach": 173.0,
      "eng": 1.0,
-     "watch": 2.44,
+     "watch": 2.46,
      "link": "https://www.tiktok.com/@supervision.doo/video/7711064586652355846?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -494,7 +538,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530336953653764098"
     }
    },
-   "views": 261.0,
+   "views": 262.0,
    "eng": 1.0
   },
   {
@@ -519,7 +563,7 @@
      "views": 173.0,
      "reach": 173.0,
      "eng": 1.0,
-     "watch": 2.44,
+     "watch": 2.43,
      "link": "https://www.tiktok.com/@supervision.doo/video/7710956730582174983?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -555,7 +599,7 @@
      "views": 174.0,
      "reach": 174.0,
      "eng": 1.0,
-     "watch": 2.94,
+     "watch": 2.93,
      "link": "https://www.tiktok.com/@supervision.doo/video/7710693959940590869?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -653,10 +697,10 @@
    "scheduled": "2026-11-20 12:30",
    "channels": {
     "instagram": {
-     "views": 64.0,
-     "reach": 40.0,
+     "views": 67.0,
+     "reach": 42.0,
      "eng": 0.0,
-     "watch": 3.27,
+     "watch": 3.46,
      "link": "https://www.instagram.com/reel/Df9jbw9jQUM/"
     },
     "tiktok": {
@@ -674,7 +718,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529506581827420160"
     }
    },
-   "views": 245.0,
+   "views": 248.0,
    "eng": 1.0
   },
   {
@@ -699,7 +743,7 @@
      "views": 172.0,
      "reach": 172.0,
      "eng": 1.0,
-     "watch": 2.84,
+     "watch": 1.81,
      "link": "https://www.tiktok.com/@supervision.doo/video/7709951858814602517?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -725,10 +769,10 @@
    "scheduled": "2026-11-19 12:30",
    "channels": {
     "instagram": {
-     "views": 79.0,
-     "reach": 59.0,
+     "views": 81.0,
+     "reach": 60.0,
      "eng": 1.0,
-     "watch": 2.35,
+     "watch": 2.56,
      "link": "https://www.instagram.com/reel/Df6-j9EiAjF/"
     },
     "tiktok": {
@@ -746,7 +790,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7529144121672798209"
     }
    },
-   "views": 247.0,
+   "views": 249.0,
    "eng": 3.0
   },
   {
@@ -941,10 +985,10 @@
    "scheduled": "2026-11-16 12:30",
    "channels": {
     "instagram": {
-     "views": 179.0,
-     "reach": 136.0,
+     "views": 181.0,
+     "reach": 137.0,
      "eng": 1.0,
-     "watch": 3.79,
+     "watch": 3.92,
      "link": "https://www.instagram.com/reel/DfzQODeFC7K/"
     },
     "tiktok": {
@@ -962,7 +1006,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528057015819038722"
     }
    },
-   "views": 471.0,
+   "views": 473.0,
    "eng": 1.0
   },
   {
