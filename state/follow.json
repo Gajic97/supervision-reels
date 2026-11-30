@@ -2563,5 +2563,59 @@
   "url": "https://rs.linkedin.com/company/tico-computers",
   "city": "Beograd",
   "reason": "Projektovanje i ugradnja sistema video nadzora (LinkedIn stranica, Beograd)"
+ },
+ {
+  "date": "2026-11-30",
+  "network": "instagram",
+  "name": "Alarm Elektronik",
+  "handle": "@alarmelektronik",
+  "url": "https://www.instagram.com/alarmelektronik/",
+  "city": "Paraćin",
+  "reason": "Ugradnja alarma, interfona, kontrola pristupa i video nadzora (IP/HDCVI); sajt alarmelektronik.rs navodi Paraćin"
+ },
+ {
+  "date": "2026-11-30",
+  "network": "instagram",
+  "name": "KGB Vision Group",
+  "handle": "@kgbvision",
+  "url": null,
+  "city": "Obrenovac (Beograd)",
+  "reason": "Ugradnja video nadzora, alarma, kontrole pristupa i rampi; Vojvode Mišića 179, Obrenovac (handle iz kataloga webtrag.rs)"
+ },
+ {
+  "date": "2026-11-30",
+  "network": "instagram",
+  "name": "Macchina Security",
+  "handle": "@macchinasecurity",
+  "url": null,
+  "city": "Čačak / Beograd",
+  "reason": "Instalacija sigurnosnih sistema, poslovnica Kursulina 1, Čačak (handle iz kataloga webtrag.rs)"
+ },
+ {
+  "date": "2026-11-30",
+  "network": "tiktok",
+  "name": "KGB Vision Group",
+  "handle": "@kgbvisiongroup",
+  "url": "https://www.tiktok.com/@kgbvisiongroup",
+  "city": "Obrenovac (Beograd)",
+  "reason": "Licencirani instalater video nadzora, alarma i kontrole pristupa; TikTok link sa sajta kgb.co.rs"
+ },
+ {
+  "date": "2026-11-30",
+  "network": "linkedin",
+  "name": "El-ko Racunari (EL-KO Vrbas)",
+  "handle": null,
+  "url": "https://www.linkedin.com/in/el-ko-racunari-alarmi-videonadzor-61841568",
+  "city": "Vrbas",
+  "reason": "Vlasnik EL-KO Vrbas, ugradnja video nadzora i alarmnih sistema"
+ },
+ {
+  "date": "2026-11-30",
+  "network": "linkedin",
+  "name": "Jonik d.o.o.",
+  "handle": "jonik-doo",
+  "url": null,
+  "city": "Beograd",
+  "reason": "Integrator sistema tehničke zaštite (video nadzor, alarmi, kontrola pristupa), Jurija Gagarina 28/1, Novi Beograd"
  }
 ]
