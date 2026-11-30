@@ -1,0 +1,16 @@
+Kamera u boji noću, 3K: Hikvision ColorVu DS-2CE12KF0T-LFS sa objektivom 3.6 mm.
+
+Greška pre kupovine: 3K kamera na snimaču koji ne podržava 3K. Snimač mora da podržava kanal na 3K rezoluciji (2960 x 1665), inače kamera radi na nižoj rezoluciji.
+
+Pre kupovine proveri:
+- snimač: DVR ili XVR sa 3K kanalom (NVR i PoE svič ne trebaju)
+- kabl: radi preko koaksijalnog kabla, signal TVI, AHD, CVI ili CVBS
+- objektiv: 3.6 mm za uži ugao i više detalja na daljinu; za širi kadar blizu ulaza postoji 2.8 mm
+
+Belo i IC svetlo do 40 m, slika u boji i noću dok je uključeno belo svetlo. Ugrađen mikrofon, kućište IP67, rad od -40 do 60 °C.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju, isporuka za 2 radna dana. Link u bio.
+
+Koji snimač imaš sada? Napiši u komentar.
+
+#kameraubojinocu #videonadzor #colorvu #hikvision #supervision

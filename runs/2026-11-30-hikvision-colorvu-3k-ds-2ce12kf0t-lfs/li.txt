@@ -1,0 +1,7 @@
+Kamera u boji noću sa 3K rezolucijom: Hikvision ColorVu DS-2CE12KF0T-LFS, objektiv 3.6 mm.
+
+Kod nadogradnje postojeće 2 MP analogne instalacije vredi proveriti snimač: kanal mora da podržava 3K (2960 x 1665) u odabranom režimu (TVI, AHD, CVI ili CVBS), inače kamera radi na nižoj rezoluciji. Kabl ostaje isti koaksijalni; NVR i PoE svič nisu potrebni.
+
+Specifikacije: ColorVu senzor, belo i IC svetlo do 40 m, ugrađen mikrofon (jednosmerni audio preko koaksijala), 12 VDC do 5,2 W, IP67, -40 do 60 °C. Za širi kadar postoji varijanta 2.8 mm.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju, isporuka za 2 radna dana.

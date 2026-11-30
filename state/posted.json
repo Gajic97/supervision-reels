@@ -1727,5 +1727,63 @@
   "buffer_post_id": "6b0bbc015d4376bde3090546",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-11-29-hikvision-kamera-u-boji-nocu-ds-2cd1t27g3-liu"
+ },
+ {
+  "date": "2026-11-30",
+  "product_id": 12965,
+  "product": "Komplet video nadzora HiLook 2x bullet THC-B120-P 2MP + DVR-204Q-M1",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/komplet-video-nadzora-2-kamere/",
+  "keyword": "komplet video nadzora",
+  "format": "f3",
+  "hook_type": "lista",
+  "hook_text": "Komplet mora da ima 3 stvari. / Komplet video nadzora sa 2 kamere",
+  "music_style": "chill",
+  "music_track": "chill/fassounds-good-night-lofi-cozy-chill-music-160166.mp3",
+  "price": 26800,
+  "buffer_posts": {
+   "instagram": "6b0d0dd2f861a56d875dfae1",
+   "tiktok": "6b0d0dd3f3fb620256a0488b",
+   "linkedin": "6b0d0dd43e3c7401221e28f0"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-11-30 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-11-30-komplet-2-bullet-hilook.mp4",
+  "buffer_post_id": "6b0d0dd2f861a56d875dfae1",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-11-30-komplet-2-bullet-hilook"
+ },
+ {
+  "date": "2026-11-30",
+  "product_id": 4120,
+  "product": "DS-2CE12KF0T-LFS 3.6mm Hikvision HD-TVI ColorVu bullet kamera 3K",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/hd-tvi-bullet-kamera-ds-2ce12kf0t-lfs-3-6mm/",
+  "keyword": "kamera u boji noću",
+  "format": "f8",
+  "hook_type": "ako-onda",
+  "hook_text": "Ako snimač nema 3K, ne vidiš 3K. / Kamera u boji noću · 3K",
+  "music_style": "chill",
+  "music_track": "chill/atlasaudio-lofi-chill-589987.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b0d0dd4f861a56d875dfb80",
+   "tiktok": "6b0d0dd5fdca5b489438e4e7",
+   "linkedin": "6b0d0dd6ccd8867028646624"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-11-30 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-11-30-hikvision-colorvu-3k-ds-2ce12kf0t-lfs.mp4",
+  "buffer_post_id": "6b0d0dd4f861a56d875dfb80",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-11-30-hikvision-colorvu-3k-ds-2ce12kf0t-lfs"
  }
 ]
