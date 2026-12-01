@@ -1,0 +1,9 @@
+Wi-Fi kamera za dvorište i manje objekte: EZVIZ CS-H3c.
+
+Spoljna kamera 1080p (1/2,7" CMOS, 30 fps) sa objektivom 4 mm F2.0 i vidnim poljem 82° horizontalno. Snima na microSD do 512 GB ili u EZVIZ CloudPlay uz pretplatu, pa za jednu poziciju nije potreban snimač.
+
+AI detekcija razlikuje ljudski lik od pokreta grana, a IR noćni vid dopire do 30 m. Pored Wi-Fi veze na 2,4 GHz ima i RJ45 port 10/100. Kućište je IP67, radna temperatura od -30 do 50 °C.
+
+Napomena za montažu: kamera traži stalno napajanje DC 12 V / 1 A (do 6 W) i nije rešenje za pozicije bez struje.
+
+Na stanju, isporuka za 2 radna dana. Cena 4.870 RSD: super-vision.rs

@@ -1,0 +1,9 @@
+NVR snimač 8 kanala za manje objekte: Hikvision DS-7108NI-Q1.
+
+Za radionicu, ordinaciju, magacin ili benzinsku stanicu sa pet do osam IP kamera, kada nema potrebe za rek ormanom. Ulaz je do 6 MP po kanalu, kompresija H.265+, a dekodiranje 1 kanal @6 MP, 2 kanala @4 MP ili 4 kanala @1080p.
+
+Kućište 200 × 200 × 48 mm i napajanje 12 VDC / 1,5 A (do 10 W bez diska) omogućavaju montažu u razvodni orman uz svič i rad sa malog UPS-a. Jedno SATA ležište za disk do 6 TB, jedan Gigabit port, HDMI i VGA istovremeno. Pametne funkcije: prelazak linije, upad u zonu, pametna pretraga i ubrzana reprodukcija.
+
+Ograničenja koja treba znati: nema PoE portove (kamere preko PoE sviča), nema alarmne ulaze i izlaze, propusni opseg 60/60 Mbps. Za halu ili zgradu bira se model iz veće serije.
+
+Isporuka za 2 radna dana. Cena na upit: super-vision.rs ili 062/618-736.
