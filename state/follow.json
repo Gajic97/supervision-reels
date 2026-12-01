@@ -2617,5 +2617,23 @@
   "url": null,
   "city": "Beograd",
   "reason": "Integrator sistema tehničke zaštite (video nadzor, alarmi, kontrola pristupa), Jurija Gagarina 28/1, Novi Beograd"
+ },
+ {
+  "date": "2026-12-01",
+  "network": "linkedin",
+  "name": "Vlade Davidović (DNP Inženjering Novi Sad)",
+  "handle": null,
+  "url": "https://www.linkedin.com/in/vlade-davidovi%C4%87-2298a517b/",
+  "city": "Novi Sad",
+  "reason": "Suvlasnik DNP Inženjering Novi Sad, licence MUP-a za projektovanje i nadzor nad izvođenjem sistema tehničke zaštite"
+ },
+ {
+  "date": "2026-12-01",
+  "network": "linkedin",
+  "name": "Ivana Maslaković (Mimtech)",
+  "handle": null,
+  "url": "https://www.linkedin.com/in/ivanamaslakovic/",
+  "city": "Beograd",
+  "reason": "Suosnivačica Mimtech doo (Zvezdara), ugradnja video nadzora, alarma i video interfona uz pametnu kuću"
  }
 ]
