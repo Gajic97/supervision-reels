@@ -2635,5 +2635,14 @@
   "url": "https://www.linkedin.com/in/ivanamaslakovic/",
   "city": "Beograd",
   "reason": "Suosnivačica Mimtech doo (Zvezdara), ugradnja video nadzora, alarma i video interfona uz pametnu kuću"
+ },
+ {
+  "date": "2026-12-02",
+  "network": "linkedin",
+  "name": "Secut d.o.o.",
+  "handle": "secut-doo",
+  "url": "https://rs.linkedin.com/company/secut-doo",
+  "city": "Beograd (Novi Beograd, Bulevar Mihajla Pupina 6)",
+  "reason": "Fizičko i tehničko obezbeđenje od 2002, tehnička zaštita objekata"
  }
 ]
