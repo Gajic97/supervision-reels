@@ -1,0 +1,16 @@
+Kamera u boji noću: turret ili bullet? Hikvision DS-2CE72KF3T-LS (A, turret) i DS-2CE12KF3T-LS (B, bullet), obe 3K ColorVu, objektiv 2.8 mm.
+
+Slika je ista klasa, razlika je kućište:
+- obe 3K (2960 x 1665), belo i IR svetlo do 40 m, slika u boji noću
+- obe HD-TVI: idu koaksijalnim kablom na DVR ili XVR snimač, ne na NVR
+- obe napajanje 12 VDC adapterom, kućište IP67, rade od -40 do 60 °C
+- obe imaju ugrađen mikrofon
+- turret: ugao se fino podešava i posle montaže
+
+Biraš po mestu montaže: ulaz, dvorište ili parking.
+
+Cena na upit: super-vision.rs ili 062/618-736. Isporuka za 2 radna dana. Link u bio.
+
+A ili B? Napiši u komentar.
+
+#kamerauboji #colorvu #videonadzor #hikvision #supervision

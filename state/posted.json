@@ -1843,5 +1843,64 @@
   "buffer_post_id": "6b0e5e96ea667602cb8f3bc2",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-01-ezviz-cs-h3c-wifi"
+ },
+ {
+  "date": "2026-12-02",
+  "product_id": 12913,
+  "product": "Komplet video nadzora Hikvision 1x turret DS-2CE76D0T-LMFS 2MP + DVR iDS-7104HQHI-M1/S",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/komplet-video-nadzora-hikvision-1x-ds-2ce76d0t-lmfs-ids-7104hqhi-m1-s/",
+  "keyword": "komplet video nadzora",
+  "format": "f6",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Treba ti samo jedna kamera? / Komplet video nadzora za jedan ulaz.",
+  "music_style": "chill",
+  "music_track": "chill/alex-morgan-lofi-chill-vlog-beats-573883.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b0fb2aff77e1a4f4ab6193b",
+   "tiktok": "6b0fb2b1667b9591ec152408",
+   "linkedin": "6b0fb2b2a547c92df8470706"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-02 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-02-komplet-hikvision-1-turret.mp4",
+  "buffer_post_id": "6b0fb2aff77e1a4f4ab6193b",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-02-komplet-hikvision-1-turret"
+ },
+ {
+  "date": "2026-12-02",
+  "product_id": 4222,
+  "product_id_b": 4131,
+  "product": "DS-2CE72KF3T-LS 2.8mm Hikvision ColorVu analogna turret kamera 5 MP (vs DS-2CE12KF3T-LS 2.8mm bullet 3K)",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/ds-2ce72kf3t-ls-2-8mm-hikvision-colorvu-turret-kamera-5mp/",
+  "keyword": "kamera u boji noću",
+  "format": "f4",
+  "hook_type": "provokativno",
+  "hook_text": "Ista kamera, dva kućišta. / Kamera u boji noću: turret ili bullet?",
+  "music_style": "chill",
+  "music_track": "chill/fassounds-good-night-lofi-cozy-chill-music-160166.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b0fb2baf77e1a4f4ab61bae",
+   "tiktok": "6b0fb2bbc64318af52710ffb",
+   "linkedin": "6b0fb2bd5cc14d2c86ccdcdb"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-02 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-02-hikvision-colorvu-turret-ili-bullet.mp4",
+  "buffer_post_id": "6b0fb2baf77e1a4f4ab61bae",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-02-hikvision-colorvu-turret-ili-bullet"
  }
 ]

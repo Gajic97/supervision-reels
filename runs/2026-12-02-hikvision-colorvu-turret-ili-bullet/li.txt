@@ -1,0 +1,7 @@
+Kamera u boji noću, dva kućišta: Hikvision DS-2CE72KF3T-LS (turret) i DS-2CE12KF3T-LS (bullet), 2.8 mm.
+
+Obe su HD-TVI ColorVu kamere rezolucije 3K (2960 x 1665), sa belim i IR svetlom dometa do 40 m, pa slika ostaje u boji dok radi belo svetlo. Rade preko koaksijalnog kabla na DVR ili XVR snimaču, ne na NVR, i ne traže PoE. Obe se napajaju standardnim 12 VDC adapterom (verzije LS, za razliku od LE koje idu na PoC), kućište je IP67, a radna temperatura od -40 do 60 °C. Obe imaju ugrađen mikrofon.
+
+Razlika je u kućištu: turret omogućava fino podešavanje ugla i posle montaže. Izbor zavisi od mesta montaže, ne od kvaliteta slike.
+
+Isporuka za 2 radna dana. Cena na upit: super-vision.rs ili 062/618-736.

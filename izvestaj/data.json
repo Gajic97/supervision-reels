@@ -1,6 +1,34 @@
 {
- "generated": "02.12.2026. 06:53",
+ "generated": "02.12.2026. 06:55",
  "reels": [
+  {
+   "date": "2026-12-02",
+   "product": "DS-2CE72KF3T-LS 2.8mm Hikvision ColorVu analogna turret kamera 5 MP (vs DS-2CE12KF3T-LS 2.8mm bullet 3K)",
+   "category": "Kamere",
+   "keyword": "kamera u boji noću",
+   "hook_type": "provokativno",
+   "hook_text": "Ista kamera, dva kućišta. / Kamera u boji noću: turret ili bullet?",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-02-hikvision-colorvu-turret-ili-bullet.mp4",
+   "scheduled": "2026-12-02 19:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
+  {
+   "date": "2026-12-02",
+   "product": "Komplet video nadzora Hikvision 1x turret DS-2CE76D0T-LMFS 2MP + DVR iDS-7104HQHI-M1/S",
+   "category": "Kompleti video nadzora",
+   "keyword": "komplet video nadzora",
+   "hook_type": "yes-pitanje",
+   "hook_text": "Treba ti samo jedna kamera? / Komplet video nadzora za jedan ulaz.",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-02-komplet-hikvision-1-turret.mp4",
+   "scheduled": "2026-12-02 12:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
   {
    "date": "2026-12-01",
    "product": "CS-H3c EZVIZ Wi-Fi kamera 2MP 1080p 4mm",
