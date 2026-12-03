@@ -1,0 +1,7 @@
+Kamera za dvorište i prilaz gde treba pratiti udaljeniju tačku: Hikvision DS-2CE18D0T-LFS, objektiv 3.6 mm.
+
+Kod izbora objektiva: 2.8 mm daje širi kadar blizu kamere, 3.6 mm uži ugao i više detalja na većoj udaljenosti. Za dugačko dvorište ili daleku kapiju zato vredi proveriti objektiv pre kupovine.
+
+Specifikacije: HD-TVI, 2 MP, Smart Hybrid Light (IC i belo LED svetlo do 60 m, noću detalji i boja na većem dometu), ugrađen mikrofon, 12 VDC do 9,8 W, IP67, -40 do 60 °C, video izlaz TVI/AHD/CVI/CVBS. Ide na DVR ili XVR preko koaksijalnog kabla; NVR i PoE svič nisu potrebni.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju, isporuka za 2 radna dana.

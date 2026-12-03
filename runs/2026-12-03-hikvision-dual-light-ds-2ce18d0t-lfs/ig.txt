@@ -1,0 +1,18 @@
+Kamera za dvorište sa dalekom kapijom: Hikvision DS-2CE18D0T-LFS, objektiv 3.6 mm, IC i belo svetlo do 60 m.
+
+Greška pre kupovine: širok ugao za tačku koja je daleko. Objektiv 2.8 mm daje širi kadar blizu kamere, a 3.6 mm uži ugao i više detalja na većoj udaljenosti.
+
+Smart Hybrid Light (dual-light): kamera po potrebi kombinuje infracrveno i belo svetlo, pa noću daje i detalje i boju na većem dometu nego obična IC kamera.
+
+Pre kupovine proveri:
+- daljina: do koje tačke treba da vidiš (kapija, prilaz)
+- snimač: HD-TVI kamera ide na DVR ili XVR preko koaksijalnog kabla, NVR i PoE svič ne trebaju
+- napolju: kućište IP67, rad od -40 do 60 °C
+
+2 MP, ugrađen mikrofon, 12 VDC do 9,8 W, video izlaz TVI, AHD, CVI i CVBS.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju, isporuka za 2 radna dana. Link u bio.
+
+Koliko ti je kapija daleko od kuće? Napiši u komentar.
+
+#kamerazadvoriste #videonadzor #duallight #hikvision #supervision
