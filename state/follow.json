@@ -2644,5 +2644,32 @@
   "url": "https://rs.linkedin.com/company/secut-doo",
   "city": "Beograd (Novi Beograd, Bulevar Mihajla Pupina 6)",
   "reason": "Fizičko i tehničko obezbeđenje od 2002, tehnička zaštita objekata"
+ },
+ {
+  "date": "2026-12-03",
+  "network": "linkedin",
+  "name": "Ekonomistelektro",
+  "handle": "ekonomistelektro",
+  "url": "https://rs.linkedin.com/company/ekonomistelektro",
+  "city": "Novi Sad",
+  "reason": "Elektro firma iz Novog Sada, izvodi kontrolu pristupa, protivprovalu i video nadzor na velikim objektima"
+ },
+ {
+  "date": "2026-12-03",
+  "network": "linkedin",
+  "name": "SysTeh Serbia",
+  "handle": "systeh-serbia",
+  "url": "https://rs.linkedin.com/company/systeh-serbia",
+  "city": "Beograd",
+  "reason": "Uvoz i projektovanje sistema tehničke zaštite (IP CCTV, alarmi, kontrola pristupa), servis u i van garancije"
+ },
+ {
+  "date": "2026-12-03",
+  "network": "linkedin",
+  "name": "Mikica Kitanović (CCTV Centar Master)",
+  "handle": null,
+  "url": "https://www.linkedin.com/in/mikica-kitanovic-aa5288111/",
+  "city": "Novi Sad (Futoški put 4)",
+  "reason": "Radi u CCTV Centar Master, regionalni distributer opreme za video nadzor sa sedištem u Novom Sadu"
  }
 ]
