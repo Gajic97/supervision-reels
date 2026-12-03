@@ -1902,5 +1902,63 @@
   "buffer_post_id": "6b0fb2baf77e1a4f4ab61bae",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-02-hikvision-colorvu-turret-ili-bullet"
+ },
+ {
+  "date": "2026-12-03",
+  "product_id": null,
+  "product": "B2B portal: spisak po objektu (konektor na terenu)",
+  "category": "B2B",
+  "url": "https://b2b.super-vision.rs/",
+  "keyword": "veleprodaja video nadzora",
+  "format": "f2",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Fali konektor na terenu? / Ceo dan staje.",
+  "music_style": "b2b",
+  "music_track": "b2b/atlasaudio-corporate-background-587329.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b1101656393f7b525e35976",
+   "tiktok": "6b110167d3dcc50e951b2754",
+   "linkedin": "6b110169f0f85dd52c5c070e"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-03 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-03-b2b-portal-spisak-po-objektu.mp4",
+  "buffer_post_id": "6b1101656393f7b525e35976",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-03-b2b-portal-spisak-po-objektu"
+ },
+ {
+  "date": "2026-12-03",
+  "product_id": 4175,
+  "product": "DS-2CE18D0T-LFS 3.6mm Hikvision HD-TVI dual-light bullet kamera 2MP",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/hd-tvi-bullet-kamera-ds-2ce18d0t-lfs-3-6mm/",
+  "keyword": "kamera za dvorište",
+  "format": "f8",
+  "hook_type": "ako-onda",
+  "hook_text": "Ako je kapija daleko, biraj 3.6 mm. / Kamera za dvorište · do 60 m",
+  "music_style": "chill",
+  "music_track": "chill/atlasaudio-lofi-chill-589987.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b11016629c7a3183cd2e4ce",
+   "tiktok": "6b1101695b599d9ceab0572d",
+   "linkedin": "6b11016a29c7a3183cd2e582"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-03 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-03-hikvision-dual-light-ds-2ce18d0t-lfs.mp4",
+  "buffer_post_id": "6b11016629c7a3183cd2e4ce",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-03-hikvision-dual-light-ds-2ce18d0t-lfs"
  }
 ]
