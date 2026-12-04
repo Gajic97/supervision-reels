@@ -1,0 +1,7 @@
+IP komplet video nadzora za jedno mesto: HiLook 1x bullet IPC-B120HA-LUC (2 MP, 2.8 mm, IP67) i NVR-104H-D (4 kanala, kamere do 6 MP, H.265+).
+
+Snimač nema ugrađene PoE portove, pa komplet sadrži PoE svič Hikvision DS-3E0106P-E/M sa 4 PoE porta. Do kamere ide jedan mrežni kabl koji nosi i sliku i napajanje, do 100 m kabla kategorije 5e ili 6. U kompletu je i hard disk WD Purple 1 TB (WD10PURX). Mrežni kabl se obračunava posebno.
+
+Kamera ima Smart Hybrid Light i ugrađen mikrofon. Na snimaču ostaju tri slobodna kanala za proširenje, a pregled je preko aplikacije Hik-Connect.
+
+Cena kompleta 29.100 RSD sa PDV-om (pojedinačno 33.350 RSD, ušteda 4.250 RSD). Isporuka za 2 radna dana: super-vision.rs

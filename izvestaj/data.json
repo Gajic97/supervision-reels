@@ -1,6 +1,34 @@
 {
- "generated": "04.12.2026. 06:45",
+ "generated": "04.12.2026. 06:47",
  "reels": [
+  {
+   "date": "2026-12-04",
+   "product": "C8C EZVIZ spoljna Wi-Fi pan-tilt kamera 4K 8MP",
+   "category": "Kamere",
+   "keyword": "Wi-Fi kamera za dvorište",
+   "hook_type": "yes-pitanje",
+   "hook_text": "Dvorište veće od jednog kadra? / Wi-Fi kamera za dvorište koja se okreće.",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-04-ezviz-c8c-pan-tilt-4k.mp4",
+   "scheduled": "2026-12-04 19:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
+  {
+   "date": "2026-12-04",
+   "product": "Komplet video nadzora HiLook 1x bullet IPC-B120HA-LUC 2MP + NVR-104H-D",
+   "category": "Kompleti video nadzora",
+   "keyword": "IP komplet video nadzora",
+   "hook_type": "izjava / broj",
+   "hook_text": "4 dela, jedna kutija. / IP komplet video nadzora za jedan ulaz.",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-04-hilook-ip-komplet-1-bullet.mp4",
+   "scheduled": "2026-12-04 12:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
   {
    "date": "2026-12-03",
    "product": "DS-2CE18D0T-LFS 3.6mm Hikvision HD-TVI dual-light bullet kamera 2MP",

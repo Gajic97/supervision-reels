@@ -1960,5 +1960,63 @@
   "buffer_post_id": "6b11016629c7a3183cd2e4ce",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-03-hikvision-dual-light-ds-2ce18d0t-lfs"
+ },
+ {
+  "date": "2026-12-04",
+  "product_id": 12987,
+  "product": "Komplet video nadzora HiLook 1x bullet IPC-B120HA-LUC 2MP + NVR-104H-D",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/ip-komplet-video-nadzora-1-kamera/",
+  "keyword": "IP komplet video nadzora",
+  "format": "f6",
+  "hook_type": "izjava / broj",
+  "hook_text": "4 dela, jedna kutija. / IP komplet video nadzora za jedan ulaz.",
+  "music_style": "chill",
+  "music_track": "chill/zephiramusic-chill-lofi-585360.mp3",
+  "price": 29100,
+  "buffer_posts": {
+   "instagram": "6b1253c22fdb99400be4b704",
+   "tiktok": "6b1253c32fdb99400be4b76e",
+   "linkedin": "6b1253c47081b199b508f93e"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-04 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-04-hilook-ip-komplet-1-bullet.mp4",
+  "buffer_post_id": "6b1253c22fdb99400be4b704",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-04-hilook-ip-komplet-1-bullet"
+ },
+ {
+  "date": "2026-12-04",
+  "product_id": 5393,
+  "product": "C8C EZVIZ spoljna Wi-Fi pan-tilt kamera 4K 8MP",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/c8c-ezviz-spoljna-wi-fi-pan-tilt-kamera-4k-8mp/",
+  "keyword": "Wi-Fi kamera za dvorište",
+  "format": "f2",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Dvorište veće od jednog kadra? / Wi-Fi kamera za dvorište koja se okreće.",
+  "music_style": "chill",
+  "music_track": "chill/velariomusic-chill-lofi-616929.mp3",
+  "price": 10530,
+  "buffer_posts": {
+   "instagram": "6b1253c550a418a6463843ce",
+   "tiktok": "6b1253c6a18c5738a01b035d",
+   "linkedin": "6b1253c77081b199b508f9f3"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-04 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-04-ezviz-c8c-pan-tilt-4k.mp4",
+  "buffer_post_id": "6b1253c550a418a6463843ce",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-04-ezviz-c8c-pan-tilt-4k"
  }
 ]
