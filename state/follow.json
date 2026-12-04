@@ -2671,5 +2671,32 @@
   "url": "https://www.linkedin.com/in/mikica-kitanovic-aa5288111/",
   "city": "Novi Sad (Futoški put 4)",
   "reason": "Radi u CCTV Centar Master, regionalni distributer opreme za video nadzor sa sedištem u Novom Sadu"
+ },
+ {
+  "date": "2026-12-04",
+  "network": "linkedin",
+  "name": "Junior Security doo",
+  "handle": "junior-security",
+  "url": "https://rs.linkedin.com/company/junior-security",
+  "city": "Zrenjanin",
+  "reason": "Zrenjaninska firma za tehničku zaštitu i video nadzor"
+ },
+ {
+  "date": "2026-12-04",
+  "network": "linkedin",
+  "name": "Daniel Gombar (Junior Security)",
+  "handle": null,
+  "url": null,
+  "city": "Zrenjanin",
+  "reason": "Vlasnik Junior Security doo, tehnička zaštita i video nadzor"
+ },
+ {
+  "date": "2026-12-04",
+  "network": "linkedin",
+  "name": "ION Solutions",
+  "handle": "ion-solutions2",
+  "url": "https://rs.linkedin.com/company/ion-solutions2",
+  "city": "Novi Sad",
+  "reason": "Pametna kuća i automatizacija objekata, Novi Sad (Instagram već na listi)"
  }
 ]
