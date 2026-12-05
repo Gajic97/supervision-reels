@@ -1,0 +1,16 @@
+Kamera sa SIM karticom za objekat koji ima struju, a nema internet: EZVIZ CS-H5, 3 MP, objektiv 4 mm.
+
+Greška pre kupovine: misliti da 4G kamera radi i tamo gde nema struje. CS-H5 nosi svoju vezu preko nano SIM kartice, pa joj ne treba ruter ni fiksni priključak, ali se napaja iz struje (12 V DC). Nije baterijska.
+
+Pre kupovine proveri:
+- struja na mestu montaže, 12 V DC
+- nano SIM kartica sa aktivnim paketom podataka
+- noću vidi do 30 m: puna boja, crno-belo ili pametni režim
+
+Za magacin na periferiji, radionicu, farmu ili kuću u izgradnji. Kućište IP67 podnosi i jaču kišu.
+
+Cena 9.399 RSD. Na stanju, isporuka za 2 radna dana, cela Srbija. Link u bio.
+
+Magacin ili radionica? Napiši u komentar.
+
+#kamerasasimkarticom #4gkamera #ezviz #supervision

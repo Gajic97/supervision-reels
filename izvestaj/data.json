@@ -1,6 +1,34 @@
 {
- "generated": "05.12.2026. 06:44",
+ "generated": "05.12.2026. 06:45",
  "reels": [
+  {
+   "date": "2026-12-05",
+   "product": "CS-H5 EZVIZ 4G kamera 3MP 4mm",
+   "category": "Kamere",
+   "keyword": "kamera sa SIM karticom",
+   "hook_type": "provokativno",
+   "hook_text": "4G kamera ipak traži struju. / Kamera sa SIM karticom nije baterijska.",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-05-ezviz-cs-h5-4g-sim.mp4",
+   "scheduled": "2026-12-05 19:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
+  {
+   "date": "2026-12-05",
+   "product": "Komplet video nadzora HiLook 1x turret THC-T120-P 2MP + DVR-204Q-M1",
+   "category": "Kompleti video nadzora",
+   "keyword": "komplet video nadzora",
+   "hook_type": "izjava / broj",
+   "hook_text": "1 kamera. 3 slobodna kanala. / Komplet video nadzora za jedno mesto",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-05-komplet-1-turret-hilook.mp4",
+   "scheduled": "2026-12-05 12:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
   {
    "date": "2026-12-04",
    "product": "C8C EZVIZ spoljna Wi-Fi pan-tilt kamera 4K 8MP",

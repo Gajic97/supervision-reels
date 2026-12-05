@@ -2018,5 +2018,63 @@
   "buffer_post_id": "6b1253c550a418a6463843ce",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-04-ezviz-c8c-pan-tilt-4k"
+ },
+ {
+  "date": "2026-12-05",
+  "product_id": 12975,
+  "product": "Komplet video nadzora HiLook 1x turret THC-T120-P 2MP + DVR-204Q-M1",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/komplet-video-nadzora-1-dome-kamera/",
+  "keyword": "komplet video nadzora",
+  "format": "f3",
+  "hook_type": "izjava / broj",
+  "hook_text": "1 kamera. 3 slobodna kanala. / Komplet video nadzora za jedno mesto",
+  "music_style": "chill",
+  "music_track": "chill/alex-morgan-lofi-chill-vlog-beats-573883.mp3",
+  "price": 25100,
+  "buffer_posts": {
+   "instagram": "6b13a4e8eaa13026b642252c",
+   "tiktok": "6b13a4e8a9e9f3efc005d56c",
+   "linkedin": "6b13a4e9eaa13026b6422583"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-05 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-05-komplet-1-turret-hilook.mp4",
+  "buffer_post_id": "6b13a4e8eaa13026b642252c",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-05-komplet-1-turret-hilook"
+ },
+ {
+  "date": "2026-12-05",
+  "product_id": 3096,
+  "product": "CS-H5 EZVIZ 4G kamera 3MP 4mm",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/kamera-cs-h5-4g/",
+  "keyword": "kamera sa SIM karticom",
+  "format": "f8",
+  "hook_type": "provokativno",
+  "hook_text": "4G kamera ipak traži struju. / Kamera sa SIM karticom nije baterijska.",
+  "music_style": "chill",
+  "music_track": "chill/fassounds-good-night-lofi-cozy-chill-music-160166.mp3",
+  "price": 9399,
+  "buffer_posts": {
+   "instagram": "6b13a4eaeaa13026b64225d9",
+   "tiktok": "6b13a4eba9e9f3efc005d62f",
+   "linkedin": "6b13a4eca9e9f3efc005d68a"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-05 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-05-ezviz-cs-h5-4g-sim.mp4",
+  "buffer_post_id": "6b13a4eaeaa13026b64225d9",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-05-ezviz-cs-h5-4g-sim"
  }
 ]
