@@ -2707,5 +2707,32 @@
   "url": null,
   "city": "Kruševac",
   "reason": "Prodaje i sklapa komplete za video nadzor, objave o kamerama; Kruševac (na Instagramu već postoji kao Feniks video nadzor)"
+ },
+ {
+  "date": "2026-12-06",
+  "network": "instagram",
+  "name": "Protecta Group DOO Beograd",
+  "handle": "@protectagroupdoo",
+  "url": "https://www.instagram.com/protectagroupdoo/",
+  "city": "Beograd (Školski trg 5)",
+  "reason": "Fizičko-tehničko obezbeđenje objekata i lica; na LinkedIn-u već praćen, ovo je njihov Instagram"
+ },
+ {
+  "date": "2026-12-06",
+  "network": "tiktok",
+  "name": "Pixel Network Novi Sad",
+  "handle": "@pixel.network.ns",
+  "url": null,
+  "city": "Novi Sad",
+  "reason": "Video nadzor i kamere, objave sa #videonadzornovisad; direktan link profila nije viđen, traži po imenu"
+ },
+ {
+  "date": "2026-12-06",
+  "network": "linkedin",
+  "name": "C.C.T.V Centar Master",
+  "handle": "c-c-t-v-centar-master",
+  "url": "https://rs.linkedin.com/company/c-c-t-v-centar-master",
+  "city": "Beograd (Zemun) i Novi Sad (Futoški put 4)",
+  "reason": "Distributer opreme za video nadzor i alarme; stranica firme (njihov Mikica Kitanović već na listi)"
  }
 ]
