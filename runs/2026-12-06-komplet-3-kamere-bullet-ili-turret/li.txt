@@ -1,0 +1,7 @@
+Komplet video nadzora HiLook sa 3 kamere postoji u dve verzije koje se razlikuju samo po kućištu kamera: 3x bullet THC-B120-P (28.900 RSD) ili 3x turret THC-T120-P (29.400 RSD), oba sa snimačem DVR-204Q-M1.
+
+Zajedničko: kamere 2 MP, 2.8 mm, EXIR do 20 m, IP66, izlazni signal preklopiv između TVI, AHD, CVI i CVBS; snimač sa 4 kanala, H.265 Pro+, HDMI i VGA; napajanje 5 A, DC i BNC konektori i disk WD Purple 1 TB. Jedan kanal ostaje slobodan, a ležište prima disk do 10 TB.
+
+Kada bullet: spoljni zidovi i ograde, gde nadstrešni deo štiti objektiv od kiše. Kada turret: kad ugao treba fino podesiti i posle montaže, i bez odsjaja infracrvenog svetla jer nema staklene kupole.
+
+Cene su sa PDV-om; bullet komplet je 4.620 RSD (14%) jeftiniji nego kupljeno pojedinačno. Na stanju, isporuka za 2 radna dana: super-vision.rs

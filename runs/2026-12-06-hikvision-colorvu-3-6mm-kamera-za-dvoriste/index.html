@@ -1,0 +1,147 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:'Poppins',sans-serif;background:#0b1a14}
+#bg{position:absolute;inset:0;background:radial-gradient(1300px 1100px at 50% 36%,#1a4231 0%,#0e251b 55%,#06110b 100%)}
+#grid{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(#6cc08f 1px,transparent 1px),linear-gradient(90deg,#6cc08f 1px,transparent 1px);background-size:72px 72px}
+.blob{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.35;background:#2f7a50}
+#bar{position:absolute;left:0;top:0;height:10px;background:#6cc08f;z-index:30}
+#logo{position:absolute;top:70px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;color:#fff;font-weight:700;font-size:34px;letter-spacing:2px;z-index:9}
+#logo img{width:58px;height:58px;border-radius:14px}
+#h{position:absolute;top:180px;left:70px;right:70px;text-align:center;z-index:8}
+#h .a{font-weight:800;font-size:100px;line-height:1.04;color:#fff;letter-spacing:-2px}
+#h .a em{font-style:normal;color:#6cc08f}
+#h .b{font-weight:700;font-size:52px;line-height:1.18;color:#cfe9da;margin-top:22px}
+#h .b em{font-style:normal;color:#6cc08f}
+.tile{position:absolute;transform-origin:50% 50%}
+.tile img{width:100%;height:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+#glow{position:absolute;left:240px;top:740px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#ffe9a8 0%,transparent 65%);opacity:0}
+#prod{left:270px;top:780px;width:540px;height:540px}
+.card{position:absolute;left:50px;top:600px;width:980px;height:660px;border-radius:40px;overflow:hidden;background:#0f2a1f;box-shadow:0 40px 90px rgba(0,0,0,.5),0 0 0 2px rgba(108,192,143,.35);opacity:0}
+.card svg{position:absolute;left:0;top:0;width:980px;height:660px}
+.tag{position:absolute;left:24px;top:22px;background:rgba(11,26,20,.85);color:#cfe9da;font-weight:700;font-size:28px;padding:6px 18px;border-radius:20px}
+.lbl{position:absolute;right:24px;top:22px;font-weight:800;font-size:28px;padding:6px 18px;border-radius:20px;background:rgba(11,26,20,.85);color:#cfe9da}
+#zoom{position:absolute;right:40px;bottom:40px;width:330px;height:220px;border-radius:26px;overflow:hidden;border:5px solid #6cc08f;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+#zoom svg{width:330px;height:220px;position:static}
+#zoom span{position:absolute;left:12px;top:10px;background:#6cc08f;color:#0b1a14;font-weight:800;font-size:22px;padding:2px 12px;border-radius:14px}
+#chip{position:absolute;top:1330px;left:0;right:0;display:flex;justify-content:center;z-index:7}
+#chip span{background:#fff;color:#123528;font-weight:700;font-size:46px;padding:22px 44px;border-radius:60px;box-shadow:0 18px 40px rgba(0,0,0,.35);white-space:nowrap}
+#chip span b{color:#2f7a50}
+#stamp{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;z-index:7}
+#stamp div{font-weight:800;font-size:132px;line-height:1.04;color:#fff;text-align:center;letter-spacing:-3px}
+#stamp div em{font-style:normal;color:#6cc08f}
+#endbg{position:absolute;inset:0;opacity:0;background:radial-gradient(1100px 1100px at 50% 45%,#ffffff 0%,#eef6f1 55%,#d7ebe0 100%)}
+#end{position:absolute;inset:0;opacity:0;z-index:7;text-align:center}
+#end .cat{position:absolute;top:300px;left:0;right:0;font-weight:700;font-size:40px;letter-spacing:4px;color:#2f7a50}
+#end .nm{position:absolute;top:1250px;left:40px;right:40px;white-space:nowrap;font-weight:800;font-size:80px;line-height:1.05;color:#123528;letter-spacing:-1px}
+#end .sub{position:absolute;top:1360px;left:60px;right:60px;font-weight:600;font-size:42px;color:#2f7a50}
+#end .pr{position:absolute;top:1450px;left:0;right:0;display:flex;justify-content:center}
+#end .pr>span{background:#123528;color:#fff;font-weight:800;font-size:64px;padding:18px 50px;border-radius:70px}
+#end .cta{position:absolute;top:1590px;left:0;right:0;font-weight:700;font-size:42px;color:#123528}
+#end .cta b{color:#2f7a50}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:20}
+</style></head><body>
+<div id="bg"></div><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div id="grid"></div><div id="endbg"></div>
+<div id="glow"></div>
+<!-- scena 1: noc, boja do 40 m -->
+<div class="card" id="c1">
+ <svg id="ill1" viewBox="0 0 980 660">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08140f"/><stop offset="1" stop-color="#14301f"/></linearGradient>
+  <linearGradient id="wl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff3cf" stop-opacity=".8"/><stop offset="1" stop-color="#fff3cf" stop-opacity=".06"/></linearGradient></defs>
+  <rect width="980" height="660" fill="url(#sky)"/>
+  <circle cx="820" cy="80" r="26" fill="#e9f6ef" opacity=".7"/>
+  <rect y="400" width="980" height="260" fill="#2f6b3e"/>
+  <rect x="0" y="170" width="140" height="230" fill="#c9d3cc"/><rect x="40" y="230" width="56" height="56" fill="#ffd77a" opacity=".9"/>
+  <g transform="translate(420 520)"><circle cx="0" cy="-150" r="26" fill="#e7b48a"/><rect x="-30" y="-122" width="60" height="92" rx="24" fill="#d94b3b"/><rect x="-26" y="-34" width="22" height="80" rx="10" fill="#2b3a55"/><rect x="4" y="-34" width="22" height="80" rx="10" fill="#2b3a55"/></g>
+  <g transform="translate(700 480)"><rect width="200" height="70" rx="24" fill="#e0a526"/><rect x="40" y="-40" width="120" height="50" rx="18" fill="#e0a526"/><circle cx="44" cy="74" r="22" fill="#0b1a14"/><circle cx="156" cy="74" r="22" fill="#0b1a14"/></g>
+  <path id="beam" d="M140 220 L980 360 L980 660 L520 660Z" fill="url(#wl)" stroke="#fff3cf" stroke-width="4" stroke-dasharray="14 10"/>
+  <g id="mk" font-family="Poppins" font-weight="800" font-size="30" fill="#fff3cf" text-anchor="middle"><text x="330" y="300">10 m</text><text x="520" y="330">20 m</text><text x="710" y="355">30 m</text><text x="900" y="385">40 m</text></g>
+  <g transform="translate(140 220)"><circle r="16" fill="#fff"/><circle r="7" fill="#0b1a14"/></g>
+ </svg>
+ <div class="tag">Primer</div><div class="lbl" id="l1">Noću · sivo</div>
+</div>
+<!-- scena 2: 3.6 mm, detalji na daljinu -->
+<div class="card" id="c2">
+ <svg viewBox="0 0 980 660">
+  <rect width="980" height="660" fill="url(#sky)"/>
+  <rect y="380" width="980" height="280" fill="#2f6b3e"/>
+  <polygon points="380,380 600,380 980,660 0,660" fill="#4a6b58"/>
+  <path id="wide" d="M490 640 L0 380 L0 300 L980 300 L980 380Z" fill="#fff3cf" opacity=".12"/>
+  <path id="narrow" d="M490 640 L360 300 L620 300Z" fill="#fff3cf" opacity=".35" stroke="#fff3cf" stroke-width="4" stroke-dasharray="12 9"/>
+  <g transform="translate(430 300) scale(.6)"><rect width="200" height="70" rx="24" fill="#2e6fd1"/><rect x="40" y="-40" width="120" height="50" rx="18" fill="#2e6fd1"/><rect x="70" y="22" width="60" height="22" rx="4" fill="#fff"/><circle cx="44" cy="74" r="22" fill="#0b1a14"/><circle cx="156" cy="74" r="22" fill="#0b1a14"/></g>
+  <g transform="translate(490 640)"><circle r="16" fill="#fff"/><circle r="7" fill="#0b1a14"/></g>
+  <g font-family="Poppins" font-weight="800" font-size="30" text-anchor="middle"><text id="tw" x="140" y="360" fill="#cfe9da">2.8 mm: šire</text><text id="tn" x="490" y="270" fill="#fff3cf">3.6 mm: dalje</text></g>
+ </svg>
+ <div id="zoom"><svg viewBox="0 0 330 220"><rect width="330" height="220" fill="#2b4a3a"/><g transform="translate(35 70)"><rect width="260" height="96" rx="32" fill="#2e6fd1"/><rect x="50" y="-56" width="160" height="66" rx="22" fill="#2e6fd1"/><rect x="60" y="-46" width="60" height="44" rx="8" fill="#bcd3f5"/><rect x="140" y="-46" width="60" height="44" rx="8" fill="#bcd3f5"/><rect x="85" y="34" width="90" height="34" rx="5" fill="#fff" stroke="#123528" stroke-width="3"/></g></svg><span>Uvećano</span></div>
+ <div class="tag">Primer</div><div class="lbl">Prilaz · parking</div>
+</div>
+<div class="tile" id="prod"><img src="assets/prod.png"></div>
+<div id="logo"><img src="assets/supervision-ikonica-512.png">SUPERVISION</div>
+<div id="h"><div class="a"></div><div class="b"></div></div>
+<div id="chip"><span></span></div>
+<div id="stamp"><div></div></div>
+<div id="endimg" class="tile" style="left:280px;top:420px;width:520px;height:520px;opacity:0"><img src="assets/prod.png"></div>
+<div id="end"><div class="cat">KAMERA ZA DVORIŠTE · BOJA NOĆU</div><div class="nm">Hikvision DS-2CE12DF3T-LFS</div><div class="sub">ColorVu · 2 MP · objektiv 3.6 mm</div>
+<div class="pr"><span>Cena na upit</span></div><div class="cta">Zatraži ponudu · <b>062/618-736</b></div></div>
+<div id="bar"></div>
+<div id="flash"></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUTS=[2.6,5.4,8.4,10.9];
+const H=[
+ [0,2.6,'Ako je dvorište<br><em>dugačko</em>,','<em>kamera za dvorište</em> treba<br>3.6 mm i boju noću.'],
+ [2.6,5.4,'Noću <em>u boji</em>,<br>ne sivo.',''],
+ [5.4,8.4,'<em>3.6 mm</em>: više<br>detalja na daljinu.',''],
+];
+const CH=[[3.2,5.4,'<b>Belo LED svetlo</b> · 40 m'],[6.4,8.4,'Lice ili <b>tablice</b> na daljinu']];
+const ST=[[8.4,9.2,'Ugrađen<br><em>mikrofon</em>.'],[9.2,10.0,'<em>IP67</em><br>-40 do 60 °C.'],[10.0,10.9,'Ide na <em>DVR</em>,<br>NVR ne treba.']];
+function jolt(t){let s=1;CUTS.forEach(c=>{const d=t-c;if(d>=0&&d<0.25)s*=1+0.06*(1-d/0.25)});return s}
+window.render=function(t){
+ $('bar').style.width=(t/14*1080)+'px';
+ $('b1').style.transform=`translate(${100+120*Math.sin(t*0.7)}px,${300+80*Math.cos(t*0.5)}px)`;
+ $('b2').style.transform=`translate(${560+100*Math.cos(t*0.6)}px,${1200+90*Math.sin(t*0.8)}px)`;
+ $('grid').style.backgroundPosition=`0 ${t*18}px`;
+ const J=jolt(t);
+ const hk=t<2.6;const hp=ease(cl(t/0.8));const sw=Math.sin(t*2.2);
+ $('prod').style.opacity=hk?1:0;
+ $('prod').style.transform=`translateY(${(1-hp)*140+12*sw}px) scale(${(0.86+0.14*hp)*J}) rotateY(${(1-hp)*-40}deg) rotate(${1.5*sw}deg)`;
+ $('glow').style.opacity=hk?0.25+0.15*Math.sin(t*5):0;
+ // scena 1
+ const o1=t>=2.6&&t<5.4?ease(cl((t-2.6)/0.3)):0;$('c1').style.opacity=o1;$('c1').style.transform=`translateY(${(1-o1)*120}px) scale(${(0.96+0.04*o1)*J})`;
+ const on=cl((t-3.1)/0.5);$('beam').setAttribute('opacity',on*(0.85+0.15*Math.sin(t*7)));
+ $('ill1').style.filter=`grayscale(${1-on}) brightness(${0.75+0.25*on})`;
+ $('l1').textContent=on>0.5?'Noću · u boji':'Noću · sivo';
+ [...$('mk').children].forEach((m,i)=>m.setAttribute('opacity',cl((t-3.5-i*0.3)/0.2)));
+ // scena 2
+ const o2=t>=5.4&&t<8.4?ease(cl((t-5.4)/0.3)):0;$('c2').style.opacity=o2;$('c2').style.transform=`translateY(${(1-o2)*120}px) scale(${(0.96+0.04*o2)*J})`;
+ const n=cl((t-5.9)/0.5);$('narrow').setAttribute('opacity',n);$('tn').setAttribute('opacity',n);$('wide').setAttribute('opacity',0.12*(1-n)+0.04);$('tw').setAttribute('opacity',cl((t-5.5)/0.2)*(1-0.6*n));
+ const z=back(cl((t-6.6)/0.4));$('zoom').style.opacity=cl((t-6.6)/0.1);$('zoom').style.transform=`scale(${0.4+0.6*z})`;$('zoom').style.transformOrigin='70% 0%';
+ const hh=H.find(h=>t>=h[0]&&t<h[1]);const he=$('h');
+ if(hh){he.querySelector('.a').innerHTML=hh[2];he.querySelector('.b').innerHTML=hh[3];
+  const local=t-hh[0];const p=hh[0]===0?1:back(cl(local/0.35));
+  he.style.opacity=hh[0]===0?1:cl(local/0.12);he.style.transform=`scale(${0.86+0.14*p})`;
+  he.querySelector('.a').style.fontSize=hh[0]===0?'100px':'86px';
+  he.querySelector('.b').style.opacity=hh[3]?cl((t-1.0)/0.25):0;
+  he.querySelector('.b').style.transform=`translateY(${(1-ease(cl((t-1.0)/0.3)))*30}px)`;}
+ else he.style.opacity=0;
+ const c=CH.find(c=>t>=c[0]&&t<c[1]);const ce=$('chip');
+ if(c){ce.querySelector('span').innerHTML=c[2];const p=back(cl((t-c[0])/0.35));ce.style.opacity=cl((t-c[0])/0.1)*cl((c[1]-t)/0.15);ce.style.transform=`translateY(${(1-p)*80}px)`;}
+ else ce.style.opacity=0;
+ const sm=ST.find(s=>t>=s[0]&&t<s[1]);const se=$('stamp');
+ if(sm){se.querySelector('div').innerHTML=sm[2];const p=cl((t-sm[0])/0.14);se.style.opacity=1;se.style.transform=`scale(${1.5-0.5*ease(p)}) rotate(${(1-ease(p))*-4}deg)`;}
+ else se.style.opacity=0;
+ const pr=ease(cl((t-10.9)/0.4));$('endbg').style.opacity=pr;$('end').style.opacity=pr;
+ const eq=ease(cl((t-10.95)/0.5));$('endimg').style.opacity=t>=10.9?cl((t-10.9)/0.2):0;$('endimg').style.transform=`translateY(${(1-eq)*60}px) scale(${(0.85+0.15*eq)*J}) rotate(${0.8*Math.sin(t*2)}deg)`;
+ [...$('end').children].forEach((e,i)=>{const q=ease(cl((t-11.0-i*0.08)/0.4));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*40}px)`;});
+ $('end').querySelector('.pr>span').style.transform=`scale(${t>12.1?1+0.03*Math.sin((t-12.1)*Math.PI*2):1})`;
+ $('logo').style.color=pr>0.5?'#123528':'#fff';
+ let f=0;CUTS.forEach(cu=>{const d=t-cu;if(d>=0&&d<0.12)f=Math.max(f,0.5*(1-d/0.12))});$('flash').style.opacity=f;
+};
+function fit(){const e=document.querySelector('#end .nm');let s=80;while(e.scrollWidth>1000&&s>40){s-=2;e.style.fontSize=s+'px'}}
+window.ready=Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r}))).then(()=>document.fonts.ready).then(()=>{fit();render(0)});
+</script></body></html>

@@ -1,0 +1,13 @@
+Kamera za dvorište koja i noću snima u boji: Hikvision DS-2CE12DF3T-LFS 3.6mm, HD-TVI ColorVu bullet kamera 2 MP.
+
+Ako kamera gleda duž dvorišta, prilaza ili parkinga, objektiv 3.6 mm daje uži ugao i više detalja na većoj udaljenosti, pa lakše razaznaješ lice ili tablice na daljinu. Za širi kadar blizu kamere postoji varijanta sa 2.8 mm.
+
+Belo LED svetlo dometa do 40 m drži sliku u boji i noću, umesto crno-bele slike kao kod običnih IC kamera.
+
+Ugrađen mikrofon (audio je jednosmeran), kućište IP67, radna temperatura -40 do 60 °C, napajanje 12 VDC do 5 W. Ide na DVR ili XVR snimač preko koaksijalnog kabla, NVR i PoE svič ne trebaju. Video izlaz TVI, AHD, CVI i CVBS, pa se uklapa u većinu postojećih snimača.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju, isporuka za 2 radna dana, cela Srbija. Link u bio.
+
+Dvorište ili parking? Napiši u komentar.
+
+#kameradvoriste #videonadzor #hikvision #colorvu #supervision
