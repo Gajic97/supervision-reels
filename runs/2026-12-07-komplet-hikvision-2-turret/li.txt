@@ -1,0 +1,7 @@
+Komplet video nadzora za dve tačke: Hikvision 2x turret DS-2CE76D0T-LMFS (2 MP, 2.8 mm) i DVR iDS-7104HQHI-M1/S iz AcuSense serije.
+
+Namenjen je objektu gde se prate dve tačke, najčešće ulaz i dvorište, ili ulaz i parking ispred radnje. Komplet sadrži dve kamere, snimač sa 4 kanala, hard disk WD Purple 1 TB, napajanje XED-5013S 12V 5A za sve kamere, kao i 2x DC i 2x BNC konektor. Kamere se vezuju koaksijalnim kablom RG59 sa žilama za napajanje, koji se kupuje po metru.
+
+Kamere imaju Smart Hybrid Light: noću IR, a na detekciju pokreta belo svetlo i snimak u boji. Ugrađen mikrofon snima zvuk. Turret kućište bez staklene kupole nema odsjaja noću. AcuSense snimač razlikuje ljude i vozila od lišća, kiše i životinja, pa obaveštenja stižu kad je bitno. Dva slobodna kanala ostaju za proširenje, a adapter je dimenzionisan za pun snimač.
+
+Isporuka za 2 radna dana. Cena na upit: super-vision.rs ili 062/618-736.
