@@ -2135,5 +2135,63 @@
   "buffer_post_id": "6b14f8e41c202fc1dc5a18b1",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-06-hikvision-colorvu-3-6mm-kamera-za-dvoriste"
+ },
+ {
+  "date": "2026-12-07",
+  "product_id": 12915,
+  "product": "Komplet video nadzora Hikvision 2x turret DS-2CE76D0T-LMFS 2MP + DVR iDS-7104HQHI-M1/S",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/komplet-video-nadzora-hikvision-2x-ds-2ce76d0t-lmfs-ids-7104hqhi-m1-s/",
+  "keyword": "komplet video nadzora",
+  "format": "f6",
+  "hook_type": "izjava / broj",
+  "hook_text": "2 kamere, 1 kutija. / Komplet video nadzora za ulaz i dvorište.",
+  "music_style": "chill",
+  "music_track": "chill/velariomusic-chill-lofi-616929.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b164798d51de05ba6567427",
+   "tiktok": "6b164798d51de05ba6567467",
+   "linkedin": "6b16479985735df213980851"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-07 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-07-komplet-hikvision-2-turret.mp4",
+  "buffer_post_id": "6b164798d51de05ba6567427",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-07-komplet-hikvision-2-turret"
+ },
+ {
+  "date": "2026-12-07",
+  "product_id": 5401,
+  "product": "CS-TY1 4MP EZVIZ unutrašnja Wi-Fi kamera 2K+ koja se okreće",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/cs-ty1-4mp-ezviz-unutrasnja-wi-fi-kamera-2k-koja-se-okrece/",
+  "keyword": "Wi-Fi kamera za stan",
+  "format": "f5",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Hoćeš da vidiš ceo stan? / Wi-Fi kamera za stan koja se okreće.",
+  "music_style": "chill",
+  "music_track": "chill/alex-morgan-lofi-chill-vlog-beats-573883.mp3",
+  "price": 5260,
+  "buffer_posts": {
+   "instagram": "6b16479a66486dea50a3bc44",
+   "tiktok": "6b16479b85735df2139808d4",
+   "linkedin": "6b16479ba5bed0ae3e3e79d6"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-07 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-07-ezviz-cs-ty1-wifi-kamera-za-stan.mp4",
+  "buffer_post_id": "6b16479a66486dea50a3bc44",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-07-ezviz-cs-ty1-wifi-kamera-za-stan"
  }
 ]
