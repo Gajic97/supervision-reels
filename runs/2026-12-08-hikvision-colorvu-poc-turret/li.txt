@@ -1,0 +1,7 @@
+Kamera u boji noću sa napajanjem kroz koaksijalni kabl: Hikvision DS-2CE72KF3T-LE 2.8mm, HD-TVI ColorVu Smart Hybrid Light turret, 3K (2960 x 1665).
+
+PoC (Power over Coax) napaja kameru iz snimača kroz isti kabl kojim ide slika, pa na kameri nije potreban poseban adapter. Rešenje za duže spoljne prilaze i ograde gde je teško dovesti napajanje. Uslov je PoC DVR ili XVR snimač; kamera ne radi na NVR-u. Za standardno 12 VDC napajanje postoji model DS-2CE72KF3T-LS.
+
+Specifikacije: belo i IR svetlo do 40 m, 12 VDC ± 25% ili PoC.at (oko 7,8 W), IP67, metalno kućište, -40 do 60 °C.
+
+Cena na upit: super-vision.rs ili 062/618-736.

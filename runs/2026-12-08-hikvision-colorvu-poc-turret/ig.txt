@@ -1,0 +1,11 @@
+Kamera u boji noću bez adaptera kod kamere: Hikvision DS-2CE72KF3T-LE 2.8mm, ColorVu turret 3K (5 MP klasa) sa PoC napajanjem. Struja ide iz snimača kroz isti koaksijalni kabl kojim ide i slika.
+
+Zgodna je za duže spoljne prilaze i ograde, gde je teško dovesti struju do kamere. Belo i IR svetlo dopiru do 40 m, kućište je IP67, a radna temperatura -40 do 60 stepeni.
+
+Važno: PoC radi samo uz snimač koji ga podržava (DVR ili XVR, ne NVR). Bez PoC snimača kameri treba poseban 12 VDC adapter. Ako ti treba standardno napajanje, postoji model DS-2CE72KF3T-LS.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju. Link u bio.
+
+Imaš utičnicu kod kamere ili ne? Napiši u komentar.
+
+#kamerauboji #videonadzor #hikvision #colorvu #supervision

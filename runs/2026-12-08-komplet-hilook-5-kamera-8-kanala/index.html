@@ -1,0 +1,187 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:'Poppins',sans-serif;background:#0b1a14}
+#bg{position:absolute;inset:0;background:radial-gradient(1300px 1100px at 50% 36%,#1a4231 0%,#0e251b 55%,#06110b 100%)}
+#grid{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(#6cc08f 1px,transparent 1px),linear-gradient(90deg,#6cc08f 1px,transparent 1px);background-size:72px 72px}
+.blob{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.35;background:#2f7a50}
+#bar{position:absolute;left:0;top:0;height:10px;background:#6cc08f;z-index:30}
+#logo{position:absolute;top:70px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;color:#fff;font-weight:700;font-size:34px;letter-spacing:2px;z-index:9}
+#logo img{width:58px;height:58px;border-radius:14px}
+#h{position:absolute;top:180px;left:70px;right:70px;text-align:center;z-index:8}
+#h .a{font-weight:800;font-size:100px;line-height:1.04;color:#fff;letter-spacing:-2px}
+#h .a em{font-style:normal;color:#6cc08f}
+#h .b{font-weight:700;font-size:50px;line-height:1.18;color:#cfe9da;margin-top:22px}
+#h .b em{font-style:normal;color:#6cc08f}
+.tile{position:absolute;transform-origin:50% 50%}
+.tile img{width:100%;height:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.5))}
+#glow{position:absolute;left:240px;top:700px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,#6cc08f 0%,transparent 65%);opacity:0}
+#hdvr{left:300px;top:690px;width:480px;height:480px}
+.hc{width:190px;height:190px}
+#card{position:absolute;left:50px;top:560px;width:980px;height:760px;border-radius:40px;overflow:hidden;background:#0f2a1f;box-shadow:0 40px 90px rgba(0,0,0,.5),0 0 0 2px rgba(108,192,143,.35);opacity:0}
+#card svg{position:absolute;left:0;top:0;width:980px;height:760px}
+.tag{position:absolute;left:24px;top:22px;background:rgba(11,26,20,.85);color:#cfe9da;font-weight:700;font-size:28px;padding:6px 18px;border-radius:20px}
+#lbl{position:absolute;right:24px;top:22px;font-weight:800;font-size:28px;padding:6px 18px;border-radius:20px;background:rgba(11,26,20,.85);color:#cfe9da}
+#s2{position:absolute;left:70px;top:560px;width:940px;height:800px;opacity:0;z-index:5}
+#s2dvr{left:290px;top:0;width:360px;height:360px}
+#slots{position:absolute;left:0;top:390px;width:940px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.sl{height:170px;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:34px;opacity:0}
+.sl.on{background:#fff;color:#123528;box-shadow:0 16px 30px rgba(0,0,0,.35)}
+.sl.on i{display:block;width:64px;height:40px;margin-bottom:10px;border-radius:10px;background:#123528;position:relative}
+.sl.on i:after{content:'';position:absolute;right:-16px;top:12px;width:16px;height:16px;border-radius:50%;background:#6cc08f}
+.sl.off{border:4px dashed #6cc08f;color:#6cc08f;background:rgba(108,192,143,.08)}
+.sl.off i{display:block;font-style:normal;font-size:60px;line-height:1;margin-bottom:6px}
+.sl small{font-size:26px;font-weight:700;opacity:.8}
+#chip{position:absolute;top:1400px;left:0;right:0;display:flex;justify-content:center;z-index:7}
+#chip span{background:#fff;color:#123528;font-weight:700;font-size:46px;padding:22px 44px;border-radius:60px;box-shadow:0 18px 40px rgba(0,0,0,.35);white-space:nowrap}
+#chip span b{color:#2f7a50}
+#pre{position:absolute;top:560px;left:0;right:0;text-align:center;font-weight:700;font-size:46px;letter-spacing:3px;color:#6cc08f;opacity:0;z-index:7}
+#stamp{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;z-index:7}
+#stamp div{font-weight:800;font-size:128px;line-height:1.04;color:#fff;text-align:center;letter-spacing:-3px}
+#stamp div em{font-style:normal;color:#6cc08f}
+#endbg{position:absolute;inset:0;opacity:0;background:radial-gradient(1100px 1100px at 50% 45%,#ffffff 0%,#eef6f1 55%,#d7ebe0 100%)}
+#end{position:absolute;inset:0;opacity:0;z-index:7;text-align:center}
+#end .cat{position:absolute;top:300px;left:0;right:0;font-weight:700;font-size:40px;letter-spacing:4px;color:#2f7a50}
+#end .nm{position:absolute;top:1250px;left:40px;right:40px;white-space:nowrap;font-weight:800;font-size:80px;line-height:1.05;color:#123528;letter-spacing:-1px}
+#end .sub{position:absolute;top:1360px;left:60px;right:60px;font-weight:600;font-size:42px;color:#2f7a50}
+#end .pr{position:absolute;top:1450px;left:0;right:0;display:flex;justify-content:center}
+#end .pr>span{background:#123528;color:#fff;font-weight:800;font-size:64px;padding:18px 50px;border-radius:70px}
+#end .pr b{color:#6cc08f}
+#end .cta{position:absolute;top:1590px;left:0;right:0;font-weight:700;font-size:42px;color:#123528}
+#end .cta b{color:#2f7a50}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:20}
+</style></head><body>
+<div id="bg"></div><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div id="grid"></div><div id="endbg"></div>
+<div id="glow"></div>
+<!-- hook: snimac + 5 kamera -->
+<div class="tile" id="hdvr"><img src="assets/dvr.png"></div>
+<div class="tile hc" id="hc0"><img src="assets/cam.png"></div>
+<div class="tile hc" id="hc1"><img src="assets/cam.png"></div>
+<div class="tile hc" id="hc2"><img src="assets/cam.png"></div>
+<div class="tile hc" id="hc3"><img src="assets/cam.png"></div>
+<div class="tile hc" id="hc4"><img src="assets/cam.png"></div>
+<!-- scena 1: osnova kuce odozgo -->
+<div id="card">
+ <svg id="ill" viewBox="0 0 980 760">
+  <defs><radialGradient id="ir" cx="0" cy="0" r="1"><stop offset="0" stop-color="#c7f0d8" stop-opacity=".6"/><stop offset="1" stop-color="#c7f0d8" stop-opacity=".05"/></radialGradient></defs>
+  <rect width="980" height="760" fill="#173826"/>
+  <g opacity=".25" fill="#6cc08f"><circle cx="90" cy="680" r="40"/><circle cx="900" cy="120" r="46"/><circle cx="880" cy="640" r="34"/><circle cx="110" cy="140" r="30"/></g>
+  <!-- ograda i kapija -->
+  <rect x="40" y="70" width="900" height="640" rx="18" fill="none" stroke="#cfd8d2" stroke-width="6" stroke-dasharray="18 12" opacity=".7"/>
+  <rect x="420" y="700" width="140" height="20" fill="#173826"/>
+  <g stroke="#cfd8d2" stroke-width="8"><line x1="420" y1="690" x2="420" y2="730"/><line x1="560" y1="690" x2="560" y2="730"/></g>
+  <!-- staza -->
+  <rect x="455" y="500" width="70" height="210" fill="#355a47"/>
+  <!-- kuca -->
+  <rect x="300" y="230" width="380" height="270" rx="10" fill="#d5ddd7"/>
+  <rect x="300" y="230" width="380" height="270" rx="10" fill="none" stroke="#9fb1a6" stroke-width="8"/>
+  <line x1="300" y1="365" x2="680" y2="365" stroke="#9fb1a6" stroke-width="6"/>
+  <text x="490" y="378" font-family="Poppins" font-weight="800" font-size="40" fill="#123528" text-anchor="middle" opacity=".55">KUĆA</text>
+  <!-- konusi -->
+  <path id="c1" d="M300 230 L60 120 L60 330Z" fill="url(#ir)"/>
+  <path id="c2" d="M680 230 L920 120 L920 330Z" fill="url(#ir)"/>
+  <path id="c3" d="M300 500 L60 420 L60 660Z" fill="url(#ir)"/>
+  <path id="c4" d="M680 500 L920 420 L920 660Z" fill="url(#ir)"/>
+  <path id="c5" d="M490 500 L390 700 L590 700Z" fill="url(#ir)"/>
+  <g id="cams" fill="#fff" stroke="#0b1a14" stroke-width="4"><circle cx="300" cy="230" r="15"/><circle cx="680" cy="230" r="15"/><circle cx="300" cy="500" r="15"/><circle cx="680" cy="500" r="15"/><circle cx="490" cy="500" r="15"/></g>
+  <g id="lbs" font-family="Poppins" font-weight="800" font-size="34" text-anchor="middle">
+   <g><circle cx="300" cy="180" r="30" fill="#6cc08f"/><text x="300" y="192" fill="#0b1a14">1</text></g>
+   <g><circle cx="680" cy="180" r="30" fill="#6cc08f"/><text x="680" y="192" fill="#0b1a14">2</text></g>
+   <g><circle cx="250" cy="550" r="30" fill="#6cc08f"/><text x="250" y="562" fill="#0b1a14">3</text></g>
+   <g><circle cx="730" cy="550" r="30" fill="#6cc08f"/><text x="730" y="562" fill="#0b1a14">4</text></g>
+   <g><rect x="580" y="600" width="140" height="52" rx="26" fill="#6cc08f"/><text x="650" y="637" fill="#0b1a14" font-size="30">5 · Ulaz</text></g>
+  </g>
+ </svg>
+ <div class="tag">Primer</div>
+ <div id="lbl">Pogled odozgo</div>
+</div>
+<!-- scena 2: kanali snimaca -->
+<div id="s2">
+ <div class="tile" id="s2dvr"><img src="assets/dvr.png"></div>
+ <div id="slots">
+  <div class="sl on"><i></i>CH1</div><div class="sl on"><i></i>CH2</div><div class="sl on"><i></i>CH3</div><div class="sl on"><i></i>CH4</div>
+  <div class="sl on"><i></i>CH5</div><div class="sl off"><i>+</i><small>slobodno</small></div><div class="sl off"><i>+</i><small>slobodno</small></div><div class="sl off"><i>+</i><small>slobodno</small></div>
+ </div>
+</div>
+<div id="logo"><img src="assets/supervision-ikonica-512.png">SUPERVISION</div>
+<div id="h"><div class="a"></div><div class="b"></div></div>
+<div id="chip"><span></span></div>
+<div id="pre">PRE KUPOVINE PROVERI:</div>
+<div id="stamp"><div></div></div>
+<div id="endimg" class="tile" style="left:200px;top:410px;width:680px;height:680px;opacity:0"><img src="assets/kit.png"></div>
+<div id="end"><div class="cat">KOMPLET VIDEO NADZORA · 5 KAMERA</div><div class="nm">HiLook 5× THC-B120-P</div><div class="sub">Ušteda u kompletu 5.350 RSD (14%)</div>
+<div class="pr"><span><b id="odo">32.200</b> RSD</span></div><div class="cta">super-vision.rs · <b>062/618-736</b></div></div>
+<div id="bar"></div>
+<div id="flash"></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-x,3);
+const back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const CUTS=[2.6,5.4,8.4,10.9];
+const PRICE=32200;
+const H=[
+ [0,2.6,'Ako su <em>5 kamera</em>,<br>uzmi <em>8 kanala</em>.','<em>Komplet video nadzora</em><br>sa 3 kanala u rezervi.'],
+ [2.6,5.4,'Sve 4 strane<br>kuće <em>+ ulaz</em>.',''],
+ [5.4,8.4,'<em>3 kanala</em><br>ostaju slobodna.',''],
+];
+const CH=[[3.2,5.4,'<b>5 kamera</b> · IC do 20 m'],[6.9,8.4,'DVR-108G-M1/T · <b>8 kanala</b>']];
+const ST=[[8.4,9.2,'<em>8 kanala</em>,<br>5 zauzeto.'],[9.2,10.0,'Disk <em>1 TB</em><br>u kompletu.'],[10.0,10.9,'Radi i sa<br><em>starim koaksom</em>.']];
+// hook: 5 kamera oko snimaca (x,y su levi gornji ugao, 190 px)
+const HC=[[70,700,-1],[820,700,1],[90,1120,-1],[800,1120,1],[445,1230,0]];
+function jolt(t){let s=1;CUTS.forEach(c=>{const d=t-c;if(d>=0&&d<0.25)s*=1+0.06*(1-d/0.25)});return s}
+function fmt(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+window.render=function(t){
+ $('bar').style.width=(t/14*1080)+'px';
+ $('b1').style.transform=`translate(${100+120*Math.sin(t*0.7)}px,${300+80*Math.cos(t*0.5)}px)`;
+ $('b2').style.transform=`translate(${560+100*Math.cos(t*0.6)}px,${1200+90*Math.sin(t*0.8)}px)`;
+ $('grid').style.backgroundPosition=`0 ${t*18}px`;
+ const J=jolt(t);
+ const hk=t<2.6;const hp=ease(cl(t/0.7));
+ $('hdvr').style.opacity=hk?1:0;
+ $('hdvr').style.transform=`translateY(${(1-hp)*140+10*Math.sin(t*2)}px) scale(${(0.88+0.12*hp)*J}) rotate(${(1-hp)*-5+1.2*Math.sin(t*1.7)}deg)`;
+ HC.forEach(([x,y,d],i)=>{const e=$('hc'+i);const t0=0.15+i*0.18;const q=back(cl((t-t0)/0.4));
+  e.style.left=x+'px';e.style.top=y+'px';e.style.opacity=hk?cl((t-t0)/0.12):0;
+  const sw=Math.sin(t*2.4+i);e.style.transform=`translate(${(1-q)*d*-260}px,${(1-q)*120+8*sw}px) scale(${(0.5+0.5*q)*J}) rotate(${d*4*sw}deg)`;});
+ $('glow').style.opacity=hk?0.3+0.12*Math.sin(t*5):0;
+ // scena 1
+ const co=t>=2.6&&t<5.4?ease(cl((t-2.6)/0.3)):0;$('card').style.opacity=co;
+ $('card').style.transform=`translateY(${(1-co)*120}px) scale(${(0.96+0.04*co)*J})`;
+ ['c1','c2','c3','c4','c5'].forEach((c,i)=>{const p=cl((t-2.95-i*0.3)/0.3);$(c).setAttribute('opacity',p*(0.8+0.2*Math.sin(t*6+i)));});
+ [...$('lbs').children].forEach((g,i)=>{const p=back(cl((t-3.0-i*0.3)/0.3));g.setAttribute('opacity',cl((t-3.0-i*0.3)/0.1));g.setAttribute('transform',`translate(0 ${(1-p)*24})`)});
+ // scena 2
+ const so=t>=5.4&&t<8.4?cl((t-5.4)/0.2):0;$('s2').style.opacity=so;
+ const dq=back(cl((t-5.45)/0.45));$('s2dvr').style.transform=`translateY(${(1-dq)*-80+8*Math.sin(t*2)}px) scale(${(0.85+0.15*dq)*J})`;
+ [...document.querySelectorAll('.sl')].forEach((s,i)=>{const t0=5.75+i*0.17;const q=back(cl((t-t0)/0.3));s.style.opacity=cl((t-t0)/0.1);
+  const pulse=s.classList.contains('off')&&t>7.2?1+0.05*Math.sin((t-7.2)*9):1;s.style.transform=`scale(${(0.6+0.4*q)*pulse})`;});
+ // naslovi
+ const hh=H.find(h=>t>=h[0]&&t<h[1]);const he=$('h');
+ if(hh){he.querySelector('.a').innerHTML=hh[2];he.querySelector('.b').innerHTML=hh[3];
+  const local=t-hh[0];const p=hh[0]===0?1:back(cl(local/0.35));
+  he.style.opacity=hh[0]===0?1:cl(local/0.12);he.style.transform=`scale(${0.86+0.14*p})`;
+  he.querySelector('.a').style.fontSize=hh[0]===0?'96px':'86px';
+  he.querySelector('.b').style.opacity=hh[3]?cl((t-1.0)/0.25):0;
+  he.querySelector('.b').style.transform=`translateY(${(1-ease(cl((t-1.0)/0.3)))*30}px)`;}
+ else he.style.opacity=0;
+ const c=CH.find(c=>t>=c[0]&&t<c[1]);const ce=$('chip');
+ if(c){ce.querySelector('span').innerHTML=c[2];const p=back(cl((t-c[0])/0.35));ce.style.opacity=cl((t-c[0])/0.1)*cl((c[1]-t)/0.15);ce.style.transform=`translateY(${(1-p)*80}px)`;}
+ else ce.style.opacity=0;
+ $('chip').style.top=t>=5.4?'1430px':'1400px';
+ const pq=t>=8.4&&t<10.9;$('pre').style.opacity=pq?cl((t-8.4)/0.15):0;
+ const sm=ST.find(s=>t>=s[0]&&t<s[1]);const se=$('stamp');
+ if(sm){se.querySelector('div').innerHTML=sm[2];const p=cl((t-sm[0])/0.14);se.style.opacity=1;se.style.transform=`scale(${1.5-0.5*ease(p)}) rotate(${(1-ease(p))*-4}deg)`;}
+ else se.style.opacity=0;
+ // kraj
+ const pr=ease(cl((t-10.9)/0.4));$('endbg').style.opacity=pr;$('end').style.opacity=pr;
+ const eq=ease(cl((t-10.95)/0.5));$('endimg').style.opacity=t>=10.9?cl((t-10.9)/0.2):0;$('endimg').style.transform=`translateY(${(1-eq)*60}px) scale(${(0.85+0.15*eq)*J}) rotate(${0.8*Math.sin(t*2)}deg)`;
+ [...$('end').children].forEach((e,i)=>{const q=ease(cl((t-11.0-i*0.08)/0.4));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*40}px)`;});
+ const od=ease(cl((t-11.3)/0.9));$('odo').textContent=od>=1?fmt(PRICE):fmt(Math.round((15000+(PRICE-15000)*od)/100)*100);
+ $('end').querySelector('.pr>span').style.transform=`scale(${t>12.2?1+0.03*Math.sin((t-12.2)*Math.PI*2):1})`;
+ $('logo').style.color=pr>0.5?'#123528':'#fff';
+ let f=0;CUTS.forEach(cu=>{const d=t-cu;if(d>=0&&d<0.12)f=Math.max(f,0.5*(1-d/0.12))});$('flash').style.opacity=f;
+};
+function fit(){const e=document.querySelector('#end .nm');const r=document.createRange();r.selectNodeContents(e);let s=80;while(r.getBoundingClientRect().width>940&&s>40){s-=2;e.style.fontSize=s+'px'}}
+window.ready=Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>{i.onload=r;i.onerror=r}))).then(()=>document.fonts.ready).then(()=>{fit();render(0)});
+</script></body></html>

@@ -2193,5 +2193,63 @@
   "buffer_post_id": "6b16479a66486dea50a3bc44",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-07-ezviz-cs-ty1-wifi-kamera-za-stan"
+ },
+ {
+  "date": "2026-12-08",
+  "product_id": 12969,
+  "product": "Komplet video nadzora HiLook 5x bullet THC-B120-P 2MP + DVR-108G-M1/T",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/komplet-video-nadzora-5-kamera/",
+  "keyword": "komplet video nadzora",
+  "format": "f8",
+  "hook_type": "ako-onda",
+  "hook_text": "Ako su 5 kamera, uzmi 8 kanala. / Komplet video nadzora sa 3 kanala u rezervi.",
+  "music_style": "chill",
+  "music_track": "chill/fassounds-good-night-lofi-cozy-chill-music-160166.mp3",
+  "price": 32200,
+  "buffer_posts": {
+   "instagram": "6b179a8eee2d0d488215014f",
+   "tiktok": "6b179a90a28b87b0a41adf14",
+   "linkedin": "6b179a91e9a01f6c1ca2e342"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-08 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-08-komplet-hilook-5-kamera-8-kanala.mp4",
+  "buffer_post_id": "6b179a8eee2d0d488215014f",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-08-komplet-hilook-5-kamera-8-kanala"
+ },
+ {
+  "date": "2026-12-08",
+  "product_id": 4216,
+  "product": "DS-2CE72KF3T-LE 2.8mm Hikvision ColorVu PoC analogna turret kamera 5 MP",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/ds-2ce72kf3t-le-2-8mm-hikvision-colorvu-poc-turret-kamera-5mp/",
+  "keyword": "kamera u boji noću",
+  "format": "f2",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Nema struje kod kamere? / Struja i slika kroz isti kabl.",
+  "music_style": "chill",
+  "music_track": "chill/atlasaudio-lofi-chill-589987.mp3",
+  "price": null,
+  "buffer_posts": {
+   "instagram": "6b179a8fe9a01f6c1ca2e24a",
+   "tiktok": "6b179a917206e7ff6209939b",
+   "linkedin": "6b179a9294f7f1d40f7381fd"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-08 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-08-hikvision-colorvu-poc-turret.mp4",
+  "buffer_post_id": "6b179a8fe9a01f6c1ca2e24a",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-08-hikvision-colorvu-poc-turret"
  }
 ]

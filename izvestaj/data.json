@@ -1,6 +1,34 @@
 {
- "generated": "08.12.2026. 06:49",
+ "generated": "08.12.2026. 06:50",
  "reels": [
+  {
+   "date": "2026-12-08",
+   "product": "DS-2CE72KF3T-LE 2.8mm Hikvision ColorVu PoC analogna turret kamera 5 MP",
+   "category": "Kamere",
+   "keyword": "kamera u boji noću",
+   "hook_type": "yes-pitanje",
+   "hook_text": "Nema struje kod kamere? / Struja i slika kroz isti kabl.",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-08-hikvision-colorvu-poc-turret.mp4",
+   "scheduled": "2026-12-08 19:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
+  {
+   "date": "2026-12-08",
+   "product": "Komplet video nadzora HiLook 5x bullet THC-B120-P 2MP + DVR-108G-M1/T",
+   "category": "Kompleti video nadzora",
+   "keyword": "komplet video nadzora",
+   "hook_type": "ako-onda",
+   "hook_text": "Ako su 5 kamera, uzmi 8 kanala. / Komplet video nadzora sa 3 kanala u rezervi.",
+   "music_style": "chill",
+   "video": "https://gajic97.github.io/supervision-reels/v/2026-12-08-komplet-hilook-5-kamera-8-kanala.mp4",
+   "scheduled": "2026-12-08 12:30",
+   "channels": {},
+   "views": 0,
+   "eng": 0
+  },
   {
    "date": "2026-12-07",
    "product": "CS-TY1 4MP EZVIZ unutrašnja Wi-Fi kamera 2K+ koja se okreće",
