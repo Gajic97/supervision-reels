@@ -1,0 +1,5 @@
+IP komplet video nadzora HiLook za dve tačke, na primer ulaz i dvorište ili ulaz i parking ispred poslovnog prostora.
+
+U kompletu: 2x kamera IPC-T220HA-LUC (2 MP, 2.8 mm, Smart Hybrid Light, mikrofon, IP67, turret bez staklene kupole), snimač NVR-104H-D (4 kanala, kamere do 6 MP, H.265+), PoE svič Hikvision DS-3E0106P-E/M sa 4 PoE porta i hard disk WD Purple 1 TB. Snimač nema ugrađene PoE portove, pa napajanje kamera daje priloženi svič: do svake kamere ide jedan mrežni kabl, do 100 m Cat5e ili Cat6. Na snimaču ostaju 2 slobodna kanala za proširenje.
+
+Cena 33.400 RSD sa PDV-om; kupljeno pojedinačno 38.290 RSD (ušteda 4.890 RSD, 13%). Na stanju, isporuka za 2 radna dana: super-vision.rs

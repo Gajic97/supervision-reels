@@ -2251,5 +2251,63 @@
   "buffer_post_id": "6b179a8fe9a01f6c1ca2e24a",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-08-hikvision-colorvu-poc-turret"
+ },
+ {
+  "date": "2026-12-09",
+  "product_id": 13001,
+  "product": "Komplet video nadzora HiLook 2x turret IPC-T220HA-LUC 2MP + NVR-104H-D",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/ip-komplet-video-nadzora-2-dome-kamere/",
+  "keyword": "IP komplet video nadzora",
+  "format": "f3",
+  "hook_type": "izjava / broj",
+  "hook_text": "2 kamere. 1 kabl do svake. / IP komplet video nadzora sa snimačem i diskom",
+  "music_style": "chill",
+  "music_track": "chill/zephiramusic-chill-lofi-585360.mp3",
+  "price": 33400,
+  "buffer_posts": {
+   "instagram": "6b18eb5f6c8b830c75029e30",
+   "tiktok": "6b18eb606c8b830c75029e75",
+   "linkedin": "6b18eb619deff8d778f04ba2"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-09 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-09-hilook-ip-komplet-2-turret.mp4",
+  "buffer_post_id": "6b18eb5f6c8b830c75029e30",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-09-hilook-ip-komplet-2-turret"
+ },
+ {
+  "date": "2026-12-09",
+  "product_id": 5396,
+  "product": "CS-H3c 2K+ EZVIZ Wi-Fi kamera 4MP 2.8mm Color",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/cs-h3c-2k-ezviz-wi-fi-kamera-4mp-2-8mm-color/",
+  "keyword": "wifi kamera u boji",
+  "format": "f5",
+  "hook_type": "provokativno",
+  "hook_text": "Silueta noću ne kaže ništa. / Wi-Fi kamera u boji, i noću",
+  "music_style": "chill",
+  "music_track": "chill/velariomusic-chill-lofi-616929.mp3",
+  "price": 7020,
+  "buffer_posts": {
+   "instagram": "6b18eb62e1411cd0877eedae",
+   "tiktok": "6b18eb6394ff621856460f05",
+   "linkedin": "6b18eb6494ff621856460f44"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-09 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-09-ezviz-cs-h3c-2k-color.mp4",
+  "buffer_post_id": "6b18eb62e1411cd0877eedae",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-09-ezviz-cs-h3c-2k-color"
  }
 ]
