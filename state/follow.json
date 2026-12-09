@@ -2815,5 +2815,32 @@
   "url": null,
   "city": "Sremska Mitrovica / Beograd",
   "reason": "Firmina LinkedIn stranica; ugrađuje alarme, video nadzor, interfone i kontrolu pristupa (zaposleni Miroslav Tufegdžić je već na listi)"
+ },
+ {
+  "date": "2026-12-09",
+  "network": "instagram",
+  "name": "Special Security d.o.o.",
+  "handle": "@special_security_novi_sad",
+  "url": "https://www.instagram.com/special_security_novi_sad/",
+  "city": "Novi Sad (iz naziva profila; proveri bio)",
+  "reason": "Firma za sigurnosne sisteme iz Novog Sada (d.o.o.), oko 200 objava na Instagramu"
+ },
+ {
+  "date": "2026-12-09",
+  "network": "linkedin",
+  "name": "Almaks Security Systems",
+  "handle": "almaks-security-systems",
+  "url": "https://rs.linkedin.com/company/almaks-security-systems",
+  "city": "Beograd (Vračar, Gospodara Vučića 129)",
+  "reason": "Inženjering firma za tehničku zaštitu od 1991, radi video nadzor (Hikvision, Dahua) i protivprovalnu zaštitu"
+ },
+ {
+  "date": "2026-12-09",
+  "network": "linkedin",
+  "name": "Ninoslav Stanojević (Smart Building Technologies)",
+  "handle": "ninoslav-stanojevic-629a1749",
+  "url": "https://www.linkedin.com/in/ninoslav-stanojevic-629a1749/",
+  "city": "Beograd",
+  "reason": "Sales and Support Engineer u Smart Building Technologies (bezbednost i pametne zgrade), ranije instalacija sigurnosnih sistema"
  }
 ]
