@@ -1,0 +1,11 @@
+Kamera u boji noću za ulaz i dvorište: Hikvision DS-2CE12KF3T-LS 2.8mm, HD-TVI ColorVu bullet, 3K (2960 x 1665).
+
+Belo i IC svetlo dopiru do 40 m i drže sliku u boji i noću. Objektiv od 2.8 mm daje širok ugao za ulaze i manje prostorije.
+
+Napaja se standardno preko 12 VDC adaptera, a ide na DVR ili XVR snimač preko koaksijalnog kabla (NVR i PoE svič joj ne trebaju). Kućište IP67, radna temperatura -40 do 60 stepeni, ugrađen mikrofon (zvuk ide kroz koaks). Ako nema napojnog voda do kamere, postoji PoC verzija DS-2CE12KF3T-LE.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju. Link u bio.
+
+Noću ti treba boja ili ti je dovoljno crno-belo? Napiši u komentar.
+
+#kamerauboji #videonadzor #hikvision #colorvu #supervision

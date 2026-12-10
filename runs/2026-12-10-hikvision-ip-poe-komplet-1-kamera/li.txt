@@ -1,0 +1,9 @@
+Komplet video nadzora za jednu tačku, sa rezervom za proširenje: Hikvision IP komplet 1x DS-2CD1321G2-LIU 2MP + NVR DS-7604NXI-K1/4P + WD Purple 1 TB.
+
+NVR ima 4 kanala i 4 ugrađena PoE porta, pa kamera dobija sliku i napajanje jednim mrežnim kablom (Cat5e/6, do 100 m po deonici), bez posebnih adaptera. Tri kanala ostaju slobodna za kamere iste serije koje se dodaju kasnije.
+
+AcuSense analiza na snimaču razlikuje ljude i vozila od lišća, kiše i životinja, što smanjuje broj nepotrebnih obaveštenja. Daljinski pristup preko aplikacije Hik-Connect (Android i iOS).
+
+Kamera DS-2CD1321G2-LIU: 2 MP, 2.8 mm, Smart Hybrid Light, ugrađen mikrofon, turret kućište bez staklene kupole.
+
+Cena na upit: super-vision.rs ili 062/618-736. Ugradnju kompleta radimo i mi.

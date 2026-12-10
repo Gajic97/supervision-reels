@@ -2309,5 +2309,63 @@
   "buffer_post_id": "6b18eb62e1411cd0877eedae",
   "template": "reel-v5-14s",
   "run": "templates/runs/2026-12-09-ezviz-cs-h3c-2k-color"
+ },
+ {
+  "date": "2026-12-10",
+  "product_id": 12937,
+  "product": "Komplet video nadzora Hikvision 1x turret IP DS-2CD1321G2-LIU 2MP + NVR DS-7604NXI-K1/4P",
+  "category": "Kompleti video nadzora",
+  "url": "https://super-vision.rs/proizvod/komplet-video-nadzora-hikvision-1x-ds-2cd1321g2-liu-ds-7604nxi-k1-4p/",
+  "keyword": "komplet video nadzora",
+  "format": "f8",
+  "hook_type": "ako-onda",
+  "hook_text": "Ako uzimaš jednu kameru, / uzmi snimač za četiri.",
+  "music_style": "chill",
+  "music_track": "chill/alex-morgan-lofi-chill-vlog-beats-573883.mp3",
+  "price": 43300,
+  "buffer_posts": {
+   "instagram": "6b1a3c67263843d08b42987c",
+   "tiktok": "6b1a3c68563a660e279e464f",
+   "linkedin": "6b1a3c68ea9a707d39473fe8"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-10 12:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-10-hikvision-ip-poe-komplet-1-kamera.mp4",
+  "buffer_post_id": "6b1a3c67263843d08b42987c",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-10-hikvision-ip-poe-komplet-1-kamera"
+ },
+ {
+  "date": "2026-12-10",
+  "product_id": 4131,
+  "product": "DS-2CE12KF3T-LS 2.8mm Hikvision HD-TVI ColorVu bullet kamera 3K",
+  "category": "Kamere",
+  "url": "https://super-vision.rs/proizvod/hd-tvi-bullet-kamera-ds-2ce12kf3t-ls-2-8mm/",
+  "keyword": "kamera u boji noću",
+  "format": "f2",
+  "hook_type": "yes-pitanje",
+  "hook_text": "Noću vidiš samo sivo? / Kamera u boji noću, 3K.",
+  "music_style": "chill",
+  "music_track": "chill/fassounds-good-night-lofi-cozy-chill-music-160166.mp3",
+  "price": 10110,
+  "buffer_posts": {
+   "instagram": "6b1a3c69daef79825d7e775e",
+   "tiktok": "6b1a3c6aea9a707d394743ad",
+   "linkedin": "6b1a3c6b563a660e279e4654"
+  },
+  "channels": [
+   "instagram",
+   "tiktok",
+   "linkedin"
+  ],
+  "scheduled": "2026-12-10 19:30",
+  "video": "https://gajic97.github.io/supervision-reels/v/2026-12-10-hikvision-colorvu-3k-bullet-ls.mp4",
+  "buffer_post_id": "6b1a3c69daef79825d7e775e",
+  "template": "reel-v5-14s",
+  "run": "templates/runs/2026-12-10-hikvision-colorvu-3k-bullet-ls"
  }
 ]

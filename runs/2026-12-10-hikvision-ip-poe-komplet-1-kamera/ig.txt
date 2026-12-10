@@ -1,0 +1,13 @@
+Komplet video nadzora za jednu kameru, sa mestom za još tri: Hikvision IP komplet 1x DS-2CD1321G2-LIU 2MP + NVR DS-7604NXI-K1/4P + disk 1 TB.
+
+Snimač ima 4 kanala i 4 ugrađena PoE porta. Danas povežeš jednu kameru, a kasnije dodaješ još tri kamere iste serije. Jednim mrežnim kablom do kamere idu i slika i napajanje, bez posebnih adaptera (do 100 m po deonici, Cat5e ili Cat6).
+
+Snimač je iz AcuSense serije: razlikuje ljude i vozila od lišća, kiše i životinja, pa obaveštenja na telefonu stižu samo kad je bitno. Pregled uživo i snimka preko besplatne aplikacije Hik-Connect.
+
+Kamera: 2 MP, 2.8 mm, Smart Hybrid Light (IC, a na pokret belo svetlo i snimak u boji), ugrađen mikrofon, turret bez staklene kupole.
+
+Cena na upit: super-vision.rs ili 062/618-736. Na stanju. Link u bio.
+
+Jedna kamera za početak ili odmah sve četiri? Napiši u komentar.
+
+#kompletvideonadzora #videonadzor #hikvision #ipkamera #supervision

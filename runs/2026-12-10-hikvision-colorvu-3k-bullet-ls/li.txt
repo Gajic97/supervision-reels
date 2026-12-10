@@ -1,0 +1,7 @@
+Kamera u boji noću za ulaze i manje prostorije: Hikvision DS-2CE12KF3T-LS 2.8mm, HD-TVI ColorVu bullet, 3K (2960 x 1665).
+
+Belo i IC svetlo do 40 m, WDR preko 130 dB, video izlaz TVI/AHD/CVI/CVBS. Napajanje 12 VDC (do 7,9 W) preko standardnog adaptera; kamera se vezuje na DVR ili XVR koaksijalnim kablom, bez NVR-a i PoE sviča. IP67, -40 do 60 °C, ugrađen mikrofon (jednosmerni audio kroz koaks).
+
+Za instalacije bez posebnog napojnog voda do kamere ista serija postoji kao DS-2CE12KF3T-LE sa PoC napajanjem.
+
+Cena na upit: super-vision.rs ili 062/618-736.
