@@ -2878,5 +2878,32 @@
   "url": "https://rs.linkedin.com/company/parabellum-doo",
   "city": "Novi Sad",
   "reason": "Firma za obezbeđenje iz Novog Sada (od 2019); specijalnosti alarmi, monitoring, tehnička zaštita"
+ },
+ {
+  "date": "2026-12-13",
+  "network": "linkedin",
+  "name": "Marko Lazović (CCTV Centar Master)",
+  "handle": "marko-lazovic-a37a7896",
+  "url": "https://www.linkedin.com/in/marko-lazovic-a37a7896/",
+  "city": "Beograd",
+  "reason": "Radi u CCTV Centar Master (Beograd, distributer i podrška za video nadzor i alarme, Hikvision/Dahua)"
+ },
+ {
+  "date": "2026-12-13",
+  "network": "linkedin",
+  "name": "Marko Sipovac (CCTV Centar Master)",
+  "handle": "marko-sipovac-33b2056a",
+  "url": "https://www.linkedin.com/in/marko-sipovac-33b2056a/",
+  "city": "Beograd",
+  "reason": "Prodaja u CCTV Centar Master (Beograd), oprema za video nadzor i alarme"
+ },
+ {
+  "date": "2026-12-13",
+  "network": "linkedin",
+  "name": "Luka Kraljević (Atlas Security)",
+  "handle": "luka-kraljevic-24314b199",
+  "url": "https://www.linkedin.com/in/luka-kraljevic-24314b199/",
+  "city": "Beograd",
+  "reason": "Atlas Security (Beograd): tehnička zaštita, video i alarm monitoring, kontrola pristupa"
  }
 ]
