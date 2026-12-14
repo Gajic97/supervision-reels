@@ -2905,5 +2905,14 @@
   "url": "https://www.linkedin.com/in/luka-kraljevic-24314b199/",
   "city": "Beograd",
   "reason": "Atlas Security (Beograd): tehnička zaštita, video i alarm monitoring, kontrola pristupa"
+ },
+ {
+  "date": "2026-12-14",
+  "network": "linkedin",
+  "name": "Selltico",
+  "handle": "selltico",
+  "url": "https://rs.linkedin.com/company/selltico",
+  "city": "Niš",
+  "reason": "LinkedIn stranica firme iz Niša; u uslugama navodi ugradnju sistema video nadzora"
  }
 ]
