@@ -2932,5 +2932,32 @@
   "url": "https://www.instagram.com/pametna_kuca/",
   "city": "Novi Sad (adresa u Petrovaradinu)",
   "reason": "Instalacija pametne kuće u Novom Sadu, partner @ion_solutions (već na listi); kandidat za saradnju na temi pametna kuća i nadzor."
+ },
+ {
+  "date": "2026-12-17",
+  "network": "tiktok",
+  "name": "Video nadzor mm.guardian",
+  "handle": "@mm.guardian",
+  "url": null,
+  "city": "Srbija (broj 061-609-1293, srpski format; grad nije naveden)",
+  "reason": "Profesionalna ugradnja video nadzora i alarma za kuće i firme, objave sa #ugradnjavideonadzora"
+ },
+ {
+  "date": "2026-12-17",
+  "network": "instagram",
+  "name": "LINKAS",
+  "handle": "@linkas.srbija",
+  "url": "https://www.instagram.com/linkas.srbija/",
+  "city": "Srbija (broj 0677 u biografiji; grad proveri na profilu)",
+  "reason": "Ugradnja video nadzora, kontrola pristupa i LED rasveta"
+ },
+ {
+  "date": "2026-12-17",
+  "network": "linkedin",
+  "name": "Bogdan Janković (Genesec DOO)",
+  "handle": "bogdan-jankovic-1b9650242",
+  "url": "https://www.linkedin.com/in/bogdan-jankovic-1b9650242/",
+  "city": "Beograd (Genesec doo, Voždovac)",
+  "reason": "Firma za sisteme obezbeđenja; objave o Hikvision i Dahua video nadzoru, interfonima i alarmima"
  }
 ]
