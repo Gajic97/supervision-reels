@@ -2959,5 +2959,23 @@
   "url": "https://www.linkedin.com/in/bogdan-jankovic-1b9650242/",
   "city": "Beograd (Genesec doo, Voždovac)",
   "reason": "Firma za sisteme obezbeđenja; objave o Hikvision i Dahua video nadzoru, interfonima i alarmima"
+ },
+ {
+  "date": "2026-12-18",
+  "network": "instagram",
+  "name": "Antenall",
+  "handle": "@antenall",
+  "url": "https://www.instagram.com/antenall/",
+  "city": "Beograd (Zemun)",
+  "reason": "Distributer sigurnosne opreme (Hikvision partner) za sistem integratore: kamere, alarmi, kontrola pristupa. B2B, nije maloprodaja."
+ },
+ {
+  "date": "2026-12-18",
+  "network": "linkedin",
+  "name": "Antenall doo",
+  "handle": "antenall-doo",
+  "url": "https://rs.linkedin.com/company/antenall-doo",
+  "city": "Beograd (Zemun)",
+  "reason": "Distributer opreme za video nadzor od 2003, partner Hikvision-a; radio projekat gradskih kamera u Beogradu."
  }
 ]
