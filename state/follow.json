@@ -3040,5 +3040,23 @@
   "url": "https://rs.linkedin.com/company/adriatecdoo",
   "city": "Kragujevac (Aleksandra Karađorđevića 34)",
   "reason": "Tehnička zaštita: distributer i integrator (Honeywell protivpožarni sistemi, kontrola pristupa HID/Suprema), navodi licence za projektovanje sistema tehničke zaštite"
+ },
+ {
+  "date": "2026-12-27",
+  "network": "linkedin",
+  "name": "Uplink Security Services",
+  "handle": "uplink-security-services",
+  "url": "https://rs.linkedin.com/company/uplink-security-services",
+  "city": "Srbija (uplink.rs; grad proveri na profilu)",
+  "reason": "Alarmni sistemi, video nadzor i 24h video/alarm monitoring (monitoring centar), planiranje i implementacija bezbednosnih sistema"
+ },
+ {
+  "date": "2026-12-27",
+  "network": "linkedin",
+  "name": "Nenad Pantić (Uplink Security Services)",
+  "handle": "nenad-pantic-1b73957a",
+  "url": "https://www.linkedin.com/in/nenad-pantic-1b73957a/",
+  "city": "Srbija",
+  "reason": "Radi u Uplink Security Services (alarmi, video nadzor, monitoring)"
  }
 ]
