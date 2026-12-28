@@ -3058,5 +3058,32 @@
   "url": "https://www.linkedin.com/in/nenad-pantic-1b73957a/",
   "city": "Srbija",
   "reason": "Radi u Uplink Security Services (alarmi, video nadzor, monitoring)"
+ },
+ {
+  "date": "2026-12-28",
+  "network": "instagram",
+  "name": "Intercom Subotica",
+  "handle": "@intercomsu",
+  "url": "https://www.instagram.com/intercomsu/",
+  "city": "Subotica",
+  "reason": "Interfoni i instalacije slabe struje u Subotici (grad u nazivu profila)"
+ },
+ {
+  "date": "2026-12-28",
+  "network": "linkedin",
+  "name": "Dejan Radenković (GARDA Security)",
+  "handle": "dejanradenkovic",
+  "url": "https://www.linkedin.com/in/dejanradenkovic/",
+  "city": "Beograd",
+  "reason": "Osnivač GARDA Security (fizičko-tehnička zaštita), bivši MUP Srbije"
+ },
+ {
+  "date": "2026-12-28",
+  "network": "linkedin",
+  "name": "Dejan Ilić (Adriatec d.o.o.)",
+  "handle": null,
+  "url": null,
+  "city": "Kragujevac",
+  "reason": "Osnivač i predsednik Adriatec d.o.o. (sistemi tehničke zaštite); traži po imenu"
  }
 ]
