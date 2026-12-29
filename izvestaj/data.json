@@ -1,5 +1,5 @@
 {
- "generated": "28.12.2026. 09:44",
+ "generated": "29.12.2026. 09:44",
  "reels": [
   {
    "date": "2026-12-10",
@@ -87,7 +87,7 @@
      "views": 160.0,
      "reach": 160.0,
      "eng": 1.0,
-     "watch": 2.71,
+     "watch": 2.7,
      "link": "https://www.tiktok.com/@supervision.doo/video/7717265246922050836?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
     },
     "linkedin": {
@@ -337,7 +337,7 @@
     },
     "tiktok": {
      "views": 423.0,
-     "reach": 422.0,
+     "reach": 423.0,
      "eng": 1.0,
      "watch": 1.71,
      "link": "https://www.tiktok.com/@supervision.doo/video/7715889134228868373?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
@@ -2933,31 +2933,9 @@
    "music_style": "minimal_tech",
    "video": "https://gajic97.github.io/supervision-reels/v/2026-10-30-hilook-thc-t120-p.mp4",
    "scheduled": "2026-10-30 12:30",
-   "channels": {
-    "instagram": {
-     "views": 100.0,
-     "reach": 43.0,
-     "eng": 0.0,
-     "watch": 5.85,
-     "link": "https://www.instagram.com/reel/DfHepdDiTXj/"
-    },
-    "tiktok": {
-     "views": 80.0,
-     "reach": 80.0,
-     "eng": 1.0,
-     "watch": 1.5,
-     "link": "https://www.tiktok.com/@supervision.doo/video/7702421802366045460?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-    },
-    "linkedin": {
-     "views": 7.0,
-     "reach": 6.0,
-     "eng": 1.0,
-     "watch": 0.0,
-     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521896319972429825"
-    }
-   },
-   "views": 187.0,
-   "eng": 2.0
+   "channels": {},
+   "views": 0,
+   "eng": 0
   },
   {
    "date": "2026-10-29",
@@ -2969,31 +2947,9 @@
    "music_style": "deep_house",
    "video": "https://gajic97.github.io/supervision-reels/v/2026-10-29-ezviz-bc1c-solarna.mp4",
    "scheduled": "2026-10-29 20:00",
-   "channels": {
-    "instagram": {
-     "views": 166.0,
-     "reach": 90.0,
-     "eng": 0.0,
-     "watch": 3.83,
-     "link": "https://www.instagram.com/reel/DfFtjnAnfVo/"
-    },
-    "tiktok": {
-     "views": 569.0,
-     "reach": 569.0,
-     "eng": 1.0,
-     "watch": 2.65,
-     "link": "https://www.tiktok.com/@supervision.doo/video/7702166673536584981?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-    },
-    "linkedin": {
-     "views": 4.0,
-     "reach": 6.0,
-     "eng": 0.0,
-     "watch": 0.0,
-     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521647229518962688"
-    }
-   },
-   "views": 739.0,
-   "eng": 1.0
+   "channels": {},
+   "views": 0,
+   "eng": 0
   },
   {
    "date": "2026-10-29",
@@ -3005,17 +2961,9 @@
    "music_style": "deep_house",
    "video": null,
    "scheduled": "2026-10-29 14:41",
-   "channels": {
-    "instagram": {
-     "views": 176.0,
-     "reach": 107.0,
-     "eng": 0.0,
-     "watch": 4.7,
-     "link": "https://www.instagram.com/reel/DfFIlUJjQ_t/"
-    }
-   },
-   "views": 176.0,
-   "eng": 0.0
+   "channels": {},
+   "views": 0,
+   "eng": 0
   }
  ]
 }
