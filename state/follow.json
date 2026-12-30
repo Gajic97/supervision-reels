@@ -3103,5 +3103,23 @@
   "url": null,
   "city": "Beograd",
   "reason": "Firma za alarmne sisteme i video nadzor iz Beograda, Ajax partner od 2018; tražiti po imenu"
+ },
+ {
+  "date": "2026-12-30",
+  "network": "instagram",
+  "name": "Mihajlo Jeremić (Elektrovizija)",
+  "handle": "@mihajlo_jeremic",
+  "url": "https://www.instagram.com/mihajlo_jeremic/",
+  "city": "Srbija",
+  "reason": "U biu video nadzor, alarmi i kontrola pristupa, označava @electrovision.rs (Elektrovizija d.o.o., srpska firma već u listi na LinkedIn-u)"
+ },
+ {
+  "date": "2026-12-30",
+  "network": "linkedin",
+  "name": "Aleksandar Isailović (CCTV Centar Master)",
+  "handle": null,
+  "url": null,
+  "city": "Srbija",
+  "reason": "Serviser u CCTV Centar Master (Srbija), video nadzor; tražiti po imenu"
  }
 ]
