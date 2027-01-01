@@ -1,5 +1,5 @@
 {
- "generated": "31.12.2026. 09:45",
+ "generated": "01.01.2027. 09:44",
  "reels": [
   {
    "date": "2026-12-10",
@@ -156,7 +156,7 @@
      "link": "https://www.instagram.com/reel/Dgr5qsAg9L8/"
     },
     "tiktok": {
-     "views": 197.0,
+     "views": 198.0,
      "reach": 197.0,
      "eng": 3.0,
      "watch": 2.78,
@@ -170,7 +170,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536029531053195264"
     }
    },
-   "views": 385.0,
+   "views": 386.0,
    "eng": 4.0
   },
   {
@@ -329,10 +329,10 @@
    "scheduled": "2026-12-05 19:30",
    "channels": {
     "instagram": {
-     "views": 139.0,
-     "reach": 99.0,
+     "views": 140.0,
+     "reach": 100.0,
      "eng": 0.0,
-     "watch": 3.04,
+     "watch": 3.06,
      "link": "https://www.instagram.com/reel/Dgk7XqGBvYg/"
     },
     "tiktok": {
@@ -350,7 +350,7 @@
      "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535048049006383104"
     }
    },
-   "views": 563.0,
+   "views": 564.0,
    "eng": 1.0
   },
   {
@@ -2717,31 +2717,9 @@
    "music_style": "synthwave",
    "video": "https://gajic97.github.io/supervision-reels/v/2026-11-02-poredjenje-snimaca-dvr-104g-k1-ids-7104.mp4",
    "scheduled": "2026-11-02 12:30",
-   "channels": {
-    "instagram": {
-     "views": 58.0,
-     "reach": 45.0,
-     "eng": 0.0,
-     "watch": 6.79,
-     "link": "https://www.instagram.com/reel/DfPNCsXleEI/"
-    },
-    "tiktok": {
-     "views": 195.0,
-     "reach": 195.0,
-     "eng": 0.0,
-     "watch": 1.71,
-     "link": "https://www.tiktok.com/@supervision.doo/video/7703535033973361972?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-    },
-    "linkedin": {
-     "views": 3.0,
-     "reach": 2.0,
-     "eng": 0.0,
-     "watch": 0.0,
-     "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7522983490469040129"
-    }
-   },
-   "views": 256.0,
-   "eng": 0.0
+   "channels": {},
+   "views": 0,
+   "eng": 0
   },
   {
    "date": "2026-11-01",

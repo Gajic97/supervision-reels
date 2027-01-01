@@ -3193,5 +3193,32 @@
   "url": null,
   "city": "Novi Sad",
   "reason": "Alarmni sistemi i video nadzor, Novi Sad (imenik planplus.rs); tražiti po imenu"
+ },
+ {
+  "date": "2027-01-01",
+  "network": "linkedin",
+  "name": "Lazar Miladinovic (Securitas Services)",
+  "handle": "lazar-miladinovic-4b585916b",
+  "url": "https://www.linkedin.com/in/lazar-miladinovic-4b585916b/",
+  "city": "Niš",
+  "reason": "Projektant sistema tehničke zaštite, licence MUP za planiranje i projektovanje; lokacija Niš na profilu"
+ },
+ {
+  "date": "2027-01-01",
+  "network": "linkedin",
+  "name": "Lazar Donić (DBS Konsel Security Service)",
+  "handle": "lazar-donić-b6abb7159",
+  "url": "https://www.linkedin.com/in/lazar-doni%C4%87-b6abb7159/",
+  "city": "Beograd",
+  "reason": "Project engineer u DBS Konsel (Beograd), licenca MUP za projektovanje tehničke zaštite, projekat video nadzora Višeg suda u Novom Sadu"
+ },
+ {
+  "date": "2027-01-01",
+  "network": "linkedin",
+  "name": "Saša Paunović",
+  "handle": "saša-paunović-27164175",
+  "url": "https://www.linkedin.com/in/sa%C5%A1a-paunovi%C4%87-27164175/",
+  "city": "Srbija",
+  "reason": "Licence MUP LT1 i LT2 za planiranje i projektovanje sistema tehničke zaštite (2024-2029); lokacija Serbia na profilu"
  }
 ]
